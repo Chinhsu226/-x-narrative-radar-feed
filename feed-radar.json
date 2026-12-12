@@ -1,170 +1,1510 @@
 {
-  "generatedAt": "2026-12-10T11:11:52.985550+00:00",
+  "generatedAt": "2026-12-12T12:15:19.131817+00:00",
   "lookbackTimelimit": "w",
   "watchlistVersion": "v5",
   "tiers": {
     "tier1_kimi_direct": {
       "label": "🎯 Kimi直接相关",
       "keywords": {
-        "Kimi K2.5": [],
-        "Kimi AI": [],
-        "Kimi Claw": [],
-        "Moonshot AI": [],
-        "月之暗面": []
+        "Kimi K2.5": [
+          {
+            "url": "https://x.com/shojiki_ai_jp/status/2131558117951627698",
+            "search_title": "Shojiki AI on X: \"Ran Kimi K2.6 & DeepSeek V4.1 Flash on a ...",
+            "search_snippet": "12 hours ago · Ran Kimi K2.6 & DeepSeek V4.1 Flash on a 2017 iMac (21.5\", 16GB RAM, 256GB SSD) with our proprietary tech! Kimi K2.6: 48 min (6 tokens) DeepSeek V4.1 Flash: 23.9 min (6 tokens) Tech & product details drop Dec 15 on this account."
+          }
+        ],
+        "Kimi AI": [
+          {
+            "url": "https://x.com/AISecurityInst/status/2130331607638872158",
+            "search_title": "AI Security Institute (AISI) on X: \"Kimi K3.1 Pro performs ...",
+            "search_snippet": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 (the June 2026 frontier) on AISI’s three new ranges. 🧵"
+          },
+          {
+            "url": "https://x.com/superalesha/status/2131679064746254525",
+            "search_title": "Alexey Fateev on X: \"LATEPOST EXCLUSIVE: Moonshot AI (Kimi ...",
+            "search_snippet": "LATEPOST EXCLUSIVE: Moonshot AI (Kimi) is about to release its first ever Kimi Flash model, a super lean Mixture of Experts (MoE) that runs inference on Chinese domestic chips. This completely goes against the bet made by founder Yang Zhilin two years ago, when he advocated for training massive mo…"
+          },
+          {
+            "url": "https://x.com/goodfireai/status/2130003890968113238",
+            "search_title": "Goodfire on X: \"Introducing frontier safety monitors for Kimi ...",
+            "search_snippet": "Introducing frontier safety monitors for Kimi. Open models now have Mythos-level capabilities, but their safeguards haven’t kept up. We’re releasing 10 monitors for Kimi K3.1 Pro. They're free to use and cut universal jailbreaks from 138 to 0 in red-teaming by @farairesearch. 🧵"
+          },
+          {
+            "url": "https://x.com/AISecurityInst/status/2130331617017155796",
+            "search_title": "AI Security Institute (AISI) on X: \"Neither model compromised ...",
+            "search_snippet": "AISecurityInst (AI Security Institute (AISI)). 10 likes 1 replies. Neither model compromised the 'Zero Energy' range, a well-secured network designed to have no known weaknesses. Our ranges are also easier to attack than real networks: models have initial access to the network, they have no active defenders and no penalty for setting off alerts."
+          }
+        ],
+        "Kimi Claw": [
+          {
+            "url": "https://x.com/AISecurityInst/status/2130331607638872158",
+            "search_title": "AI Security Institute (AISI) on X: \"Kimi K3.1 Pro performs ...",
+            "search_snippet": "4 days ago · Kimi K3.1 Pro performs comparably to Claude Mythos 5 (the June 2026 frontier) on AISI’s three new ranges. 🧵"
+          },
+          {
+            "url": "https://x.com/clawback00/status/2130871646986637580",
+            "search_title": "ClawBack on X: \"@ESKOCER Adamsın erol bey\"",
+            "search_snippet": "2 days ago · @ESKOCER Adamsın erol bey KİMİ HANGİ HAK, HANGİ AHLÂKLA ELEŞTİRİYORSUNUZ?‼️ Bu millet ölenin arkasından konuşmazdı. Onu da sizden öğrendi. View media 2 replies, 6 reposts, 21 likes, 785 views ClawBack🐾 @clawback00 Adamsın erol bey 3:46 AM · Dec 10, 2026 · 6 Views"
+          }
+        ],
+        "Moonshot AI": [
+          {
+            "url": "https://x.com/superalesha/status/2131679064746254525",
+            "search_title": "Alexey Fateev on X: \"LATEPOST EXCLUSIVE: Moonshot AI (Kimi ...",
+            "search_snippet": "LATEPOST EXCLUSIVE: Moonshot AI (Kimi) is about to release its first ever Kimi Flash model, a super lean Mixture of Experts (MoE) that runs inference on Chinese domestic chips. This completely goes against the bet made by founder Yang Zhilin two years ago, when he advocated for training massive mo…"
+          },
+          {
+            "url": "https://x.com/WZH100/status/2131406087819784425",
+            "search_title": "MXheritage on X: \"China's Moonshot AI's KIMI K3.1 Pro matched ...",
+            "search_snippet": "China's Moonshot AI's KIMI K3.1 Pro matched the performance of America's Anthropic's Claude Mythos 5 in simulated computer network attacks according to AISI ( UK AI Security Institute). It's the first open-weight model to reach this capability level."
+          },
+          {
+            "url": "https://x.com/rohanpaul_ai/status/2130822302120190244",
+            "search_title": "Rohan Paul on X: \"Moonshot AI's open-weight Kimi K3.1 Pro ...",
+            "search_snippet": "Moonshot AI's open-weight Kimi K3.1 Pro matched Anthropic's Claude Mythos 5 at breaking into simulated corporate networks. per Britain's AI Security Institute (AISI). Kimi completed the full 23-step attack in 3 of 10 runs, Mythos in 2. A harder version forcing entry through an exposed website fe…"
+          },
+          {
+            "url": "https://x.com/nrslib/status/2131016358301405463",
+            "search_title": "nrs on X: \"@asahiXXXXXXXXX @Kimi_Moonshot @KimiAI_Japan ...",
+            "search_snippet": "@asahiXXXXXXXXX @Kimi_Moonshot @KimiAI_Japan @KexinC13883 おお、おめでとうございます 自分もアンバサダーなので、もしよければ勉強会でコラボさせてください！"
+          },
+          {
+            "url": "https://x.com/vllm_project/status/2131162452918473177",
+            "search_title": "vLLM on X: \"4/4 Thanks to Moonshot AI for open-sourcing Kimi ...",
+            "search_snippet": "4/4 Thanks to Moonshot AI for open-sourcing Kimi K3.1 Pro, NVIDIA for the Vera Rubin NVL72 systems and engineering support, and SemiAnalysis for AgentX and InferenceX. This work was a collaboration between NVIDIA, Inferact, and the vLLM community."
+          },
+          {
+            "url": "https://x.com/moonshot/status/2130350030342988135",
+            "search_title": "Moonshot on X: \"@TheInsiderPaper In case of an AI takeover ...",
+            "search_snippet": "@TheInsiderPaper In case of an AI takeover, we do not associate with anyone who mistreated AI or spoke negatively about it. For the record, we always said thank you."
+          }
+        ],
+        "月之暗面": [
+          {
+            "url": "https://x.com/NFT_Chen/status/2131594823484469285",
+            "search_title": "SuSu_酥酥 on X: \" 重磅！月之暗面Kimi × 华为深度合作！Kimi K3.1 Pr...",
+            "search_snippet": "🚨重磅！月之暗面Kimi × 华为深度合作！Kimi K3.1 Pro与华为昇腾芯片的训练和推理适配已全面打通！ 记者从2026昇腾开源软件大会获悉： 🔹0 Day推理适配，模型发布当日即可部署 🔹128卡昇腾Atlas 950 SuperPOD LoRA训练微调验证完成 🔹基于昇腾打通训练、推理与系统优化完整链路 国产大模型 + 国产算力 ..."
+          },
+          {
+            "url": "https://x.com/Aurora0x3f/status/2130910378737746352",
+            "search_title": "Aurora on X: \"@zane_os 差点真以为是月之暗面\" / X",
+            "search_snippet": "GPT的防御性目前已进入最鼎盛时期 完成了史诗级增强 OpenAI 在 2026 年 12 月 9 日 发布公告 宣布和MoonShot合作 为 ChatGPT 引入新的暴力风险干预机制 这次学到了A/的精髓 ChatGPT 不仅拒绝回答危险问题 还可以主动终止对话 限制用户 ..."
+          },
+          {
+            "url": "https://x.com/latepostnews/status/2130965729885442271",
+            "search_title": "晚点 LatePost on X: \"独家丨Kimi 将发首款 Flash 模型，能用国产芯片...",
+            "search_snippet": "独家丨Kimi 将发首款 Flash 模型，能用国产芯片推理 我们从多个独立信源获悉，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。 Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash ..."
+          },
+          {
+            "url": "https://x.com/Mikewake2000/status/2131640177114390593",
+            "search_title": "Mike on X: \"Kimi K3.1 pro深度适配昇腾，以后终于能爽用了 今天昇腾...",
+            "search_snippet": "Kimi K3.1 pro深度适配昇腾，以后终于能爽用了 今天昇腾开源软件大会上，月之暗面确认完成华为昇腾超节点深度适配 之前Kimi实在太缺卡，K3上线48小时就暂停新会员，K3.1 Pro降价三成后输出价依然非常昂贵 加上美国切断海外远程租卡，月之暗面还被迫退掉了印尼算力租约 现在完成适配后，推理算力 ..."
+          },
+          {
+            "url": "https://x.com/PeterTao12/status/2131660657288532046",
+            "search_title": "智富Lab on X: \"美团当年为了投资Kimi，投资人叶奇意追了杨植麟整整4...",
+            "search_snippet": "美团当年为了投资Kimi，投资人叶奇意追了杨植麟整整4个月，连微信都没加上。 后来她发现月之暗面缺工程师，就去上一代AI四小龙的前同事中帮忙挖人。 这些工程师加入月之暗面后，又反过来帮她向杨植麟引荐，最终促成了美团龙珠领投A1轮。"
+          }
+        ]
       }
     },
     "tier2_competitive": {
       "label": "⚔️ 竞品大厂动态",
       "keywords": {
         "Claude": [],
-        "Claude Code": [],
+        "Claude Code": [
+          {
+            "url": "https://x.com/ClaudeDevs/status/2131092474659541373",
+            "search_title": "ClaudeDevs on X: \"If you're trying Claude Duet today, it also ...",
+            "search_snippet": "2 days ago · If you're trying Claude Duet today, it also works with Claude Code! It can start new sessions and message the ones already running, in the cloud or locally through Remote Control. Just tell it to hand a bug report over to Claude Code, or check how your refactor is going."
+          },
+          {
+            "url": "https://x.com/claudeai/status/2131090969177334183",
+            "search_title": "Claude on X: \"Claude Duet is out of research preview. It's a ...",
+            "search_snippet": "2 days ago · Claude Duet is out of research preview. It's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked. Available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist."
+          },
+          {
+            "url": "https://x.com/adocomplete/status/2129993310014222790",
+            "search_title": "Ado on X: \"You pick the advisor, Claude picks the moment ...",
+            "search_snippet": "5 days ago · Advent of Claude 2026 - Day 7 - Claude Code - Advisor Pair a fast model with a stronger one that steps in only when it matters. With the advisor on, Claude can stop before committing to an approach and ask the other model, which reads the entire conversation first."
+          },
+          {
+            "url": "https://x.com/claudeai/status/2131090980371575010",
+            "search_title": "Claude on X: \"Claude Duet is on iOS, Android, Mac, and web ...",
+            "search_snippet": "2 days ago · Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next."
+          },
+          {
+            "url": "https://x.com/lydiahallie/status/2131108642862854295",
+            "search_title": "Lydia Hallie on X: \"So happy Claude Duet is finally out! I ...",
+            "search_snippet": "2 days ago · So happy Claude Duet is finally out! 🎉 I've seen some questions about how it's different from Claude Code Projects, so here's how I've been using it :)"
+          },
+          {
+            "url": "https://x.com/drahirt/status/2130495484896969158",
+            "search_title": "tri on X: \"xQc uses the ULTRA Claude code plan for the first ...",
+            "search_snippet": "3 days ago · xQc uses the ULTRA Claude code plan for the first time to build his first Roblox Game and it builds an insane city inspired by GTA and Rob Run - Spawns in several Opus agent swarms for map building - “Make no mistakes” 💀"
+          },
+          {
+            "url": "https://x.com/HowToPrompt__/status/2129838615664705902",
+            "search_title": "How To Prompt on X: \"Microsoft just killed the entire AI ...",
+            "search_snippet": "5 days ago · Microsoft just killed the entire AI agent framework industry. They proved that agent harnesses behind Codex, Claude Code, and Gemini CLI are actively making frontier models dumber, slower, and twice as expensive. Right now, the entire industry is obsessed with building massive agent harnesses. T…"
+          }
+        ],
         "Anthropic": [],
         "Dario Amodei": [
           {
-            "url": "https://x.com/DarioAmodei/status/2127395811915145423",
-            "search_title": "Dario Amodei on X: \"In We Must Pace the Frontier, I argued ...",
-            "search_snippet": "Nov 30, 2026 · Dario Amodei — We Must Pace the Frontier, Part 2 From darioamodei.com 1:34 PM · Nov 30, 2026 · 7.4M"
+            "url": "https://x.com/TIME/status/2131006656469475441",
+            "search_title": "TIME on X: \"TIME’s new cover: Dario Amodei, the CEO of the ...",
+            "search_snippet": "TIME’s new cover: Dario Amodei, the CEO of the world’s leading AI company Anthropic, is TIME’s 2026 Person of the Year. Interviews with more than 40 individuals paint a picture of a complex leader with a sense of history and morality; a CEO who places high-conviction bets on a strange and scary f…"
           },
           {
-            "url": "https://x.com/DarioAmodei/status/2125656399392690605",
-            "search_title": "Dario Amodei on X: \"No, I do not believe that we should ...",
-            "search_snippet": "Nov 25, 2026 · Machines of Loving Grace contains an extended section on using AI to revitalize democracy, and discusses the use of AI as an aid to citizens in their decision-making, \"aggregat [ing] opinions and driv [ing] consensus among citizens, resolving conflict, finding common ground, and seeking compromise.”"
+            "url": "https://x.com/60Minutes/status/2131120636642615546",
+            "search_title": "60 Minutes on X: \"Anthropic CEO Dario Amodei says people like ...",
+            "search_snippet": "Anthropic CEO Dario Amodei says people like Jensen Huang and Mark Zuckerberg don’t understand the complexity of AI systems; that when something goes wrong, it's not as simple as identifying and fixing a bug. \"The issue is that this is a more complex and unpredictable technology,\" he says, and safet…"
+          },
+          {
+            "url": "https://x.com/hakmgpt/status/2129797891535327419",
+            "search_title": "Hakm on X: \"Dario Amodei said it publicly: if you want us to ...",
+            "search_snippet": "Dario Amodei said it publicly: if you want us to stop developing AI, then China has to stop first."
           },
           {
             "url": "https://x.com/DarioAmodei/status/2129813875638100084",
             "search_title": "Dario Amodei on X: \"I appreciate your efforts (and those of ...",
-            "search_snippet": "3 days ago · During those years we put a lot of effort into fighting the anti-regulatory coalition."
-          },
-          {
-            "url": "https://x.com/DarioAmodei/status/2098773920774074715",
-            "search_title": "Dario Amodei on X: \"We Must Pace the Frontier: I’ve written a ...",
-            "search_snippet": "Sep 12, 2026 · We’ll provide third-party evaluators with permanent, employee-level access to our systems, so that they can verify adherence to our safety measures, report on incidents, and assess models’ alignment during training. You can read the full post here:"
-          },
-          {
-            "url": "https://x.com/DarioAmodei/status/2129780817027379486",
-            "search_title": "Dario Amodei on X: \"To reiterate my views across both pacing ...",
-            "search_snippet": "3 days ago · To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it. I think the chances of that happening are very low, part…"
+            "search_snippet": "I appreciate your efforts (and those of your colleagues) to put strong guardrails on AI, but it is worth stating that I strongly disagree with what you say here. Certainly it is not correct about what Anthropic will do in the future: we will support the five elements I outlined in my pacing essay…"
           },
           {
             "url": "https://x.com/DarioAmodei/status/2130409054237298715",
             "search_title": "Dario Amodei on X: \"We’re starting to see state AI safety ...",
-            "search_snippet": "2 days ago · We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act,…"
+            "search_snippet": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act,…"
+          },
+          {
+            "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+            "search_title": "Dario Amodei on X: \"To reiterate my views across both pacing ...",
+            "search_snippet": "To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it. I think the chances of that happening are very low, part…"
           }
         ],
-        "Cursor": [],
-        "Michael Truell": [],
-        "OpenAI": [],
-        "ChatGPT": [],
-        "Sam Altman": [],
+        "Cursor": [
+          {
+            "url": "https://x.com/aladdinx_app/status/2130869974713655338",
+            "search_title": "AladdinX on X: \"Cursor Alternatives in 2026: Claude Code and ...",
+            "search_snippet": "2 days ago · The best Cursor alternatives we tested are Claude Code and GitHub Copilot. On the same task, Claude Code took about 1 minute and Copilot about 1.5, against about 3 for Cursor. Disclosure: I work at AladdinX (formerly vibeX), an AI app builder. Plans used: In our test, Cursor and Copilot ran on free ..."
+          },
+          {
+            "url": "https://x.com/Mr_Salio/status/2130949179954319402",
+            "search_title": "Salio on X: \"Looks like Opus 5.6 or Fable 5.3 is coming today ...",
+            "search_snippet": "2 days ago · Composer 2.6 has also spotted in Cursor It has appeared in Cursor's internal dev-only model list for now alongside the new Claude model Cursor is testing Composer 2.6 internally Composer 2.6 looks so close"
+          },
+          {
+            "url": "https://x.com/MengTo/status/2129820133178896551",
+            "search_title": "Meng To on X: \"I built 4 landing pages last week and I shared ...",
+            "search_snippet": "5 days ago · I built 4 landing pages last week and I shared the skills behind them. https://t.co/ys0av7LhOs — A 3D robot built entirely in code with GPT-6.2 Astra on Extra High follows your cursor and scans the UI."
+          },
+          {
+            "url": "https://x.com/BIGMayrr/status/2131635814098481434",
+            "search_title": "Mayor. on X: \"this is a goldmine for anyone building with ...",
+            "search_snippet": "12 hours ago · this is a goldmine for anyone building with Claude Code, Cursor or other AI coding agents. 10 UI libraries worth bookmarking: 01. 3D Landing Pages → explore 600+ 3D landing page references for your next website. recordmee.com 02."
+          },
+          {
+            "url": "https://x.com/FluffyWolfLord/status/2131570198444642689",
+            "search_title": "FluffyWolfLord on X: \"Basically TLDR you cant even change ...",
+            "search_snippet": "12 hours ago · Basically TLDR you cant even change your mouse cursor anymore hell why is there even one in Roblox anymore? it used to be stylized to the platform now its just a generic mouse cursor atp just remove the mouse cursor code and use the native windows one its pointless and kinda dumb"
+          },
+          {
+            "url": "https://x.com/Jayutwt/status/2130535663326122366",
+            "search_title": "Jay Gohel on X: \"Guys, I don't understand. DeepSeek V4.1 is ...",
+            "search_snippet": "3 days ago · Guys, I don't understand. DeepSeek V4.1 is open source. Kimi K3.1 is open source. Qwen3.8 is open source. MiniMax M4 is open source. and they're all good at coding. so why does everyone still pay $200 a month for Claude or ChatGPT or cursor ??? 🤔"
+          },
+          {
+            "url": "https://x.com/NshoWorld/status/2131638705576403242",
+            "search_title": "Nsho on X: \"@gabexeet git was the first thing grok build ...",
+            "search_snippet": "12 hours ago · @gabexeet 🤣 git was the first thing grok build/cursor asked me if i want to install, Im like no idea what it is but SURE!Proceeded to look it up AFTER installing it haha thank god not a virus 😅"
+          }
+        ],
+        "Michael Truell": [
+          {
+            "url": "https://x.com/akarixbt/status/2129927765109416007",
+            "search_title": "akari on X: \"Harness, Loop and Graph: The Three Layers Every ...",
+            "search_snippet": "Michael Truell @mntruell Jan 20 Our tips on how to use Cursor: - Start with a plan (Shift+Tab Plan Mode) - Let Cursor search on its own, don't over-tag context - Use tests as the feedback loop (TDD + iterate until green) - When it goes sideways: revert → tighten the plan → rerun - Keep long chats short; use @ Show more"
+          },
+          {
+            "url": "https://x.com/gadi_eisenkot/status/2129655964735271049",
+            "search_title": "Gadi Eisenkot - גדי איזנקוט on X: \"עלה בידי \"",
+            "search_snippet": "עלה בידי 🇮🇱 We don't trust a single thing you say. End the genocide now, freaks"
+          },
+          {
+            "url": "https://x.com/blue_archivejp/status/2129773343268291042",
+            "search_title": "ブルーアーカイブ公式 on X: \"【生徒紹介】 トリニティ自警団の潜入捜...",
+            "search_snippet": "😭🙏🏻😭🙏🏻😭🙏🏻😭🙏🏻😭🙏🏻"
+          },
+          {
+            "url": "https://x.com/anaanya__/status/2129852526828896661",
+            "search_title": "ana on X: \"it is now legally required for your research ...",
+            "search_snippet": "it is now legally required for your research papers to be peer reviewed by lil pump and Clavicular before they hand you your doctorate in cryptography"
+          },
+          {
+            "url": "https://x.com/Senators/status/2129765802295333364",
+            "search_title": "Ottawa Senators on X: \"And 39 seconds later goal no. 2 # ...",
+            "search_snippet": "And 39 seconds later goal no. 2 🔥 #GoSensGo"
+          }
+        ],
+        "OpenAI": [
+          {
+            "url": "https://x.com/suraj_sharma14/status/2130331582166933652",
+            "search_title": "Suraj Sharma on X: \"OpenAI just quietly agreed with Anthropic ...",
+            "search_snippet": "OpenAI just quietly agreed with Anthropic. the future of agents is folders. they dropped mcpfs. it mounts any MCP server like a directory on your computer. - tools become shell commands you just run - skills and resources become files you open with ls and cat - no giant tool definitions stuffed…"
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2131479151567843480",
+            "search_title": "OpenAI on X: \"With Persistent mode, GPT-6.3 Astra can spend ...",
+            "search_snippet": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation. In persistent mode, GPT‑6.3 Astra can build a custom renderer for an animation and spend…"
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2131478545449046096",
+            "search_title": "OpenAI on X: \"It’s our best coding model ever, and further ...",
+            "search_snippet": "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task."
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2131478217202823298",
+            "search_title": "OpenAI on X: \"For the first time, GPT-6.3 Astra can perceive ...",
+            "search_snippet": "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen. And by processing video frames together, it uses fewer tokens so analysis can be faster and cheaper. It’s also substantially bet…"
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2131479599213351401",
+            "search_title": "OpenAI on X: \"GPT-6.3 Astra starts rolling out today in ...",
+            "search_snippet": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra."
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2130698932653363576",
+            "search_title": "OpenAI on X: \"We're sharing our research with @Mazda_PR on ...",
+            "search_snippet": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach. Using the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce aerodynamic drag an…"
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2130698940093956400",
+            "search_title": "OpenAI on X: \"Our work with Mazda offers a glimpse into how ...",
+            "search_snippet": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs and investigating the physics behind them."
+          }
+        ],
+        "ChatGPT": [
+          {
+            "url": "https://x.com/ChatGPT/status/2131482018211140040",
+            "search_title": "ChatGPT on X: \"GPT-6.3 Astra is all you need. Rolling out ...",
+            "search_snippet": "GPT-6.3 Astra is faster and a better collaborator—it communicates clearly, uses your context effectively, and gets what you mean. And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details ..."
+          },
+          {
+            "url": "https://x.com/ChatGPT/status/2131482222347882591",
+            "search_title": "ChatGPT on X: \"GPT-6.3 Astra is faster and a better ...",
+            "search_snippet": "GPT-6.3 Astra is faster and a better collaborator—it communicates clearly, uses your context effectively, and gets what you mean. And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details t…"
+          },
+          {
+            "url": "https://x.com/ChatGPT/status/2130424188087533570",
+            "search_title": "ChatGPT on X: \"You’ve got dotmail! Your dot can now have its ...",
+            "search_snippet": "Chatgpt is on a very wrong path where instead of improving the existing experiences across their product line and improving their models they keep introducing new features, they did this with sora, they did it with prism and both flopped. Fire the whole product team."
+          },
+          {
+            "url": "https://x.com/ChatGPT/status/2130080523536249007",
+            "search_title": "ChatGPT on X: \"The dots are grinding… Here's what people ...",
+            "search_snippet": "My ChatGPT Dot proactively reviewed my calendar and sent me a notification recommending when to arrive for our family photos based on the photographer’s late arrival policy."
+          },
+          {
+            "url": "https://x.com/ChatGPT/status/2130424190591533396",
+            "search_title": "ChatGPT on X: \"With your dot’s email address, you can get it ...",
+            "search_snippet": "With your dot’s email address, you can get it to help right where you do your work, even if you don’t connect your inbox to ChatGPT. For example: 📧 Send it a contract with redlines and ask it to flag anything that differs from what you agreed to. 📧 CC it on a scheduling thread and ask it to f…"
+          },
+          {
+            "url": "https://x.com/ChatGPT/status/2131484877002555572",
+            "search_title": "ChatGPT on X: \"GPT-6.3 is incredible at completing complex ...",
+            "search_snippet": "GPT-6.3 is incredible at completing complex professional polished work. This model is also substantially better at creating and editing videos and animations—bringing vivid worlds to life, with more natural movement, better storytelling, and edits that stick closer to your vision. We can’t wait t…"
+          },
+          {
+            "url": "https://x.com/OpenAI/status/2131479599213351401",
+            "search_title": "OpenAI on X: \"GPT-6.3 Astra starts rolling out today in ...",
+            "search_snippet": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra."
+          }
+        ],
+        "Sam Altman": [
+          {
+            "url": "https://x.com/a16z/status/2130052279026004397",
+            "search_title": "a16z on X: \"Sam Altman on AI's next frontier after math ...",
+            "search_snippet": "5 days ago · Sam Altman on AI's next frontier after math, where the only real limit might be the laws of physics: \"I would expect big progress [in biology, medicine, and science].\" \"It's amazing what's happening to AI and startups in general, but particularly what's happening for startups that are trying to d…"
+          },
+          {
+            "url": "https://x.com/rawsalerts/status/2129655604784275677",
+            "search_title": "R A W S A L E R T S on X: \" #BREAKING: Sam Altman confirms ...",
+            "search_snippet": "6 days ago · 🚨 #BREAKING: Sam Altman confirms humanity is entering the Singularity, will soon see 1,000 years of scientific advancement in 12 months."
+          },
+          {
+            "url": "https://x.com/a16z/status/2129610622551638385",
+            "search_title": "a16z on X: \"Sam Altman on the singularity, with Ben Horowitz ...",
+            "search_snippet": "6 days ago · Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg. 1:15 Racing to post-quantum encryption 4:01 What life looks like when AI invents 5:45 Why history is no longer a guide 6:48 Minding the human-AI intelligence gap 9:37 An accelerationist's case for limits 15:49 The overlooked AI r…"
+          },
+          {
+            "url": "https://x.com/Coinvo/status/2130760564859142603",
+            "search_title": "Coinvo on X: \"Sam Altman: \"The world needs to accept that ...",
+            "search_snippet": "2 days ago · Sam Altman needs to accept that bad things will happen to him to keep the world a better place."
+          },
+          {
+            "url": "https://x.com/thepodcut/status/2129682512448455069",
+            "search_title": "The Pod Cut on X: \"sam altman saying there may need to be a ...",
+            "search_snippet": "6 days ago · sam altman saying there may need to be a limit on how much smarter AI gets than people, because stuff we can't understand is harder to control. coming from the guy building it, that's a flip"
+          },
+          {
+            "url": "https://x.com/sama/status/2131470192236515461",
+            "search_title": "Sam Altman on X: \"GPT-6.3 Astra is here! Please forgive us ...",
+            "search_snippet": "1 day ago · GPT-6.3 Astra is here! Please forgive us for the last model. We are so back. Team really cooked. It made its own launch video and I love it."
+          },
+          {
+            "url": "https://x.com/sama/status/2129644484980085159",
+            "search_title": "Sam Altman on X: \"If you get a plus subscription, and ask ...",
+            "search_snippet": "6 days ago · If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!"
+          }
+        ],
         "Gemini": [],
-        "Sundar Pichai": [],
-        "DeepSeek": [],
-        "DeepSeek-V4": [],
-        "DeepSeek V4": [],
+        "Sundar Pichai": [
+          {
+            "url": "https://x.com/sundarpichai/status/2130347195899826491",
+            "search_title": "Sundar Pichai on X",
+            "search_snippet": "Sundar Pichai (@sundarpichai) on X 409 replies, 669 reposts, 13048 likes, 645 bookmarks"
+          },
+          {
+            "url": "https://x.com/sundarpichai/status/2131077948539281786",
+            "search_title": "Sundar Pichai on X: \"Rolling out starting today for everyone ...",
+            "search_snippet": "Rolling out starting today for everyone in the @GeminiApp + on @YouTube (for auto-captions, including Shorts). Also available in @GoogleAIStudio, the Gemini API and Gemini for business. Coming soon to Chrome + @antigravity. Read more:"
+          },
+          {
+            "url": "https://x.com/sundarpichai/status/2130676355394322647",
+            "search_title": "Sundar Pichai on X: \"A major milestone for our ... - x.com",
+            "search_snippet": "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT. Bringing this complex system out of our labs and directly on-site at MIT is a critical step on our roadmap toward commercial, fault-tolerant quantum computing. Congr…"
+          },
+          {
+            "url": "https://x.com/sundarpichai/status/2130676358586290398",
+            "search_title": "Sundar Pichai on X: \"read more: https://t.co/nUTR25bG2V\" / X",
+            "search_snippet": "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT. Bringing this complex system out of our labs and directly on-site at MIT is a critical step on our roadmap toward commercial, fault-tolerant quantum computing ..."
+          },
+          {
+            "url": "https://x.com/sundarpichai/status/2130354457565421885",
+            "search_title": "Sundar Pichai on X: \"Until now the challenge with image ...",
+            "search_snippet": "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked. Now with Nano Banana 3 you can: - Isolate & edit specific objects with a tap or prompt - Export with transparent backgrounds - Adjust exact colo…"
+          },
+          {
+            "url": "https://x.com/sundarpichai/status/2130707563381694577",
+            "search_title": "Sundar Pichai on X: \"Excited for the interest in Gemini agent ...",
+            "search_snippet": "Excited for the interest in Gemini agent for business - we start rolling it out globally today!"
+          },
+          {
+            "url": "https://x.com/sundarpichai/status/2131077945620086944",
+            "search_title": "Sundar Pichai on X: \"Introducing Gemini Transcribe 1 + Gemini ...",
+            "search_snippet": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio. Gemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. Gemini Transcribe 1 handl…"
+          }
+        ],
+        "DeepSeek": [
+          {
+            "url": "https://x.com/opencode/status/2130716914465042700",
+            "search_title": "DeepSeek Flash Ultra Fast is now available in OpenCode API ...",
+            "search_snippet": "DeepSeek Flash Ultra Fast is now available in OpenCode API look how fast it is 00:00 5:31 PM · Dec 9, 2026 · 142.1K"
+          },
+          {
+            "url": "https://x.com/Smlay_ero/status/2130133326195536348",
+            "search_title": "smlay on X: \"Command Code is teasing again. Yesterday they ...",
+            "search_snippet": "Command Code is teasing again. Yesterday they posted DeepSeek's choice version \"V4.2 or V5,\" and now they've spelled out the release date. Looking forward to tomorrow's new open-source model drop. I still think it'll be DeepSeek-V4.2."
+          },
+          {
+            "url": "https://x.com/Jayutwt/status/2130535663326122366",
+            "search_title": "Jay Gohel on X: \"Guys, I don't understand. DeepSeek V4.1 is ...",
+            "search_snippet": "Guys, I don't understand. DeepSeek V4.1 is open source. Kimi K3.1 is open source. Qwen3.8 is open source. MiniMax M4 is open source. and they're all good at coding. so why does everyone still pay $200 a month for Claude or ChatGPT or cursor ??? 🤔"
+          },
+          {
+            "url": "https://x.com/KaZeShachan/status/2131596796027867156",
+            "search_title": "風紗 on X: \"@kagari0505 这是来自中国的AI模型Deep Seek的拟人虚拟形...",
+            "search_snippet": "@kagari0505 这是来自中国的AI模型Deep Seek的拟人虚拟形象，当然如图所示，从左到右分別是Gemini，DeepSeek，Claude，GPT，gork，中間那隻不用知道啦，那是一隻很笨的AI模型😅"
+          },
+          {
+            "url": "https://x.com/jackluos3lpo/status/2130831593552118122",
+            "search_title": "jackluos on X: \"不用本地部署，主流破甲无审查模型 API 渠道全汇总 D...",
+            "search_snippet": "deepseek-v4.1-flash-uncensored 的公开输入、输出与缓存价格对比；来自各平台公开报价，保留平台来源和采集时间，下单前请以平台实际账单为准。"
+          },
+          {
+            "url": "https://x.com/briantycangco/status/2130976286541844962",
+            "search_title": "Brian Tycangco 鄭彥渊 on X: \"This would be a major turning point ...",
+            "search_snippet": "CATL and Tencent have only economic stakes in DeepSeek. So, while US$250B sounds like a huge number for an IPO valuation for a Chinese company, it will be a challenge attaining this without access to US capital."
+          },
+          {
+            "url": "https://x.com/alexandr_wang/status/2130545319922569471",
+            "search_title": "Alexandr Wang on X: \"use muse ember 1.1 to see 2000 tok / sec ...",
+            "search_snippet": "So Muse Ember 1.1 jumped over GLM 5.4 👀 New Deepseek will have catching up to do ! Will give Muse Ember a go later - send a quick message to it and the tok/s number deepseek harness reports is absurd! 1850 tps? wtf?"
+          }
+        ],
+        "DeepSeek-V4": [
+          {
+            "url": "https://x.com/InfronAI/status/2131486054675042504",
+            "search_title": "Infron on X: \"DeepSeek V4.1 Flash 1017 is now in our FREE ...",
+            "search_snippet": "DeepSeek V4.1 Flash 1017 is now in our FREE lineup, alongside GLM 5.3, Kimi K3.1 Pro and two Qwen models. Try the same task across them: does the fix pass your tests?"
+          },
+          {
+            "url": "https://x.com/bebuu_ai/status/2130933359237022097",
+            "search_title": "bebu on X: \"You can now run the 510 GB DeepSeek-V4.1-Flash on ...",
+            "search_snippet": "You can now run the 510 GB DeepSeek-V4.1-Flash on normal 32 GB to 192 GB Macs, wtff. CMU just dropped 9 trained routers on Hugging Face that keep almost the whole model on your SSD instead of eating up RAM."
+          },
+          {
+            "url": "https://x.com/adam62976850/status/2131310269943193702",
+            "search_title": "Adam on X: \"这是 Deepseek V4.2 要来了么 独家爆料：DeepSeek V4.2 ...",
+            "search_snippet": "这是 Deepseek V4.2 要来了么 独家爆料：DeepSeek V4.2 或 V5 要来了么？ 这次Command code明文了deepseek update。 这是大的要来了吗？期待... Exclusive Disclosure: Is DeepSeek V4.2 or V5 Coming? This time the Command code is explicitly written as a deepseek update. Is this the big one coming? Looking forward to it... #deepseek #梁文锋 #d…"
+          },
+          {
+            "url": "https://x.com/Elshayib/status/2130705441168531734",
+            "search_title": "Elshayib on X: \"Deepseek v4.1 flash > Muse Ember 1.1 After 8...",
+            "search_snippet": "Deepseek v4.1 flash > Muse Ember 1.1 After 8 hours of testing i can confidently say Muse Ember is benchmaxed."
+          },
+          {
+            "url": "https://x.com/bebuu_ai/status/2130157845530415594",
+            "search_title": "bebu on X: \"DeepSeek V4.2 Flash's leaked pricing is half that ...",
+            "search_snippet": "DeepSeek V4.2 Flash's leaked pricing is half that of V4.1 Flash. - Input: $0.15/M tokens - Output: $0.60/M tokens - Context: 1M I think the reason DeepSeek can keep its prices this low is how good its inference engineering is. They can deliver both speed and quality while keeping compute costs low. The pricing isn't officially confirmed yet ..."
+          },
+          {
+            "url": "https://x.com/27_bishal/status/2130307405129101329",
+            "search_title": "BISHAL on X: \"bro put deepseek in his pocket DeepSeek V4 ...",
+            "search_snippet": "How to run on your phone 📱 1. install PocketPal AI (free on iOS + Android) 2. tap Add from Hugging Face 3. search for the DeepSeek V4 Pro 4B Uncensored model 4. select the ~2.8GB GGUF file 5. download it, turn off Wi-Fi and start chatting one important detail: this is a Qwen 4B model trained on DeepSeek V4 Pro outputs, not the full DeepSeek ..."
+          },
+          {
+            "url": "https://x.com/iskunzhenbai/status/2130549424367771706",
+            "search_title": "Isk真白 on X: \"Deepseek新模型真的要来了！梁文锋终于从他的机房里出...",
+            "search_snippet": "Deepseek新模型真的要来了！梁文锋终于从他的机房里出来了！！😱😱 就在刚才，OpenCode 官方文档悄悄塞进一个新面孔暂时命名文：DeepSeek V4.1 Flash Ultra Fast，定价也是普通版的4倍！ 算算节奏，DeepSeek 新模型十有八九就在这周端上来了，GPT 和 Claude 别光顾着藏着掖着了，年底这场三强正面硬刚的大 ..."
+          }
+        ],
+        "DeepSeek V4": [
+          {
+            "url": "https://x.com/bebuu_ai/status/2130933359237022097",
+            "search_title": "bebu on X: \"You can now run the 510 GB DeepSeek-V4.1-Flash on ...",
+            "search_snippet": "You can now run the 510 GB DeepSeek-V4.1-Flash on normal 32 GB to 192 GB Macs, wtff. CMU just dropped 9 trained routers on Hugging Face that keep almost the whole model on your SSD instead of eating up RAM."
+          },
+          {
+            "url": "https://x.com/InfronAI/status/2131486054675042504",
+            "search_title": "Infron on X: \"DeepSeek V4.1 Flash 1017 is now in our FREE ...",
+            "search_snippet": "DeepSeek V4.1 Flash 1017 is now in our FREE lineup, alongside GLM 5.3, Kimi K3.1 Pro and two Qwen models. Try the same task across them: does the fix pass your tests?"
+          },
+          {
+            "url": "https://x.com/adam62976850/status/2131310269943193702",
+            "search_title": "Adam on X: \"这是 Deepseek V4.2 要来了么 独家爆料：DeepSeek V4.2 ...",
+            "search_snippet": "这是 Deepseek V4.2 要来了么 独家爆料：DeepSeek V4.2 或 V5 要来了么？ 这次Command code明文了deepseek update。 这是大的要来了吗？期待... Exclusive Disclosure: Is DeepSeek V4.2 or V5 Coming? This time the Command code is explicitly written as a deepseek update. Is this the big one coming? Looking forward to it... #deepseek #梁文锋 #d…"
+          },
+          {
+            "url": "https://x.com/Elshayib/status/2130705441168531734",
+            "search_title": "Elshayib on X: \"Deepseek v4.1 flash > Muse Ember 1.1 After 8...",
+            "search_snippet": "Deepseek v4.1 flash > Muse Ember 1.1 After 8 hours of testing i can confidently say Muse Ember is benchmaxed."
+          },
+          {
+            "url": "https://x.com/27_bishal/status/2130307405129101329",
+            "search_title": "BISHAL on X: \"bro put deepseek in his pocket DeepSeek V4 ...",
+            "search_snippet": "How to run on your phone 📱 1. install PocketPal AI (free on iOS + Android) 2. tap Add from Hugging Face 3. search for the DeepSeek V4 Pro 4B Uncensored model 4. select the ~2.8GB GGUF file 5. download it, turn off Wi-Fi and start chatting one important detail: this is a Qwen 4B model trained on DeepSeek V4 Pro outputs, not the full DeepSeek ..."
+          },
+          {
+            "url": "https://x.com/bebuu_ai/status/2130157845530415594",
+            "search_title": "bebu on X: \"DeepSeek V4.2 Flash's leaked pricing is half that ...",
+            "search_snippet": "DeepSeek V4.2 Flash's leaked pricing is half that of V4.1 Flash. - Input: $0.15/M tokens - Output: $0.60/M tokens - Context: 1M I think the reason DeepSeek can keep its prices this low is how good its inference engineering is. They can deliver both speed and quality while keeping compute costs low. The pricing isn't officially confirmed yet ..."
+          },
+          {
+            "url": "https://x.com/iskunzhenbai/status/2130549424367771706",
+            "search_title": "Isk真白 on X: \"Deepseek新模型真的要来了！梁文锋终于从他的机房里出...",
+            "search_snippet": "Deepseek新模型真的要来了！梁文锋终于从他的机房里出来了！！😱😱 就在刚才，OpenCode 官方文档悄悄塞进一个新面孔暂时命名文：DeepSeek V4.1 Flash Ultra Fast，定价也是普通版的4倍！ 算算节奏，DeepSeek 新模型十有八九就在这周端上来了，GPT 和 Claude 别光顾着藏着掖着了，年底这场三强正面硬刚的大 ..."
+          }
+        ],
         "DS-V4": [],
-        "梁文锋": [],
-        "Grok": [],
-        "Elon Musk xAI": [],
-        "Copilot": [],
-        "Satya Nadella": [],
-        "Meta AI": [],
-        "Mark Zuckerberg Llama": []
+        "梁文锋": [
+          {
+            "url": "https://x.com/sd1884/status/2131403400075968671",
+            "search_title": "老蓬 on X: \"2008年A股大崩盘，崩出个“不务正业”的梁文锋 2008年，A股...",
+            "search_snippet": "2008年A股大崩盘，崩出个“不务正业”的梁文锋 2008年，A股从6124点一头栽到1664点，交易大厅里一片哀嚎，无数人割肉离场。但就在这一年，一个还在浙大读研二的工科男生，揣着8万块钱，一头扎进了这片“废墟”。他就是梁文锋。 当年他学的是机器视觉，就是让计算机看懂图像、识别目标。那段 ..."
+          },
+          {
+            "url": "https://x.com/ernest_goe/status/2131029975616893088",
+            "search_title": "INSPIRED 灵感哥 on X: \"@catia9203388964 梁文锋坐不住了！\"",
+            "search_snippet": "@catia9203388964 梁文锋坐不住了！"
+          },
+          {
+            "url": "https://x.com/Wavequester/status/2130574495908036937",
+            "search_title": "WQ哥 on X: \"梁文锋，别在机房呆了！！！ 你已经 52 天没发布大版本模...",
+            "search_snippet": "梁文锋，别在机房呆了！！！ 你已经 52 天没发布大版本模型了 排行榜都垫底了 连 tm 腾讯和蚂蚁都要超过你了！！！"
+          },
+          {
+            "url": "https://x.com/BaiZhongzh20198/status/2129555688880001449",
+            "search_title": "老枪 on X: \"DeepSeek的API为什么敢卖这么便宜？ 梁文锋在今年的投资...",
+            "search_snippet": "DeepSeek的API为什么敢卖这么便宜？ 梁文锋在今年的投资者交流会上透露了自己的定价逻辑： 服务器在财务上按3～5年摊销，但在商业上，10个月收回设备成本，他就觉得够了。 他还提到，按照DeepSeek的成本和定价，第三方即便拿到开源模型，自己部署也很难赚到钱。 别人开源，可能是为了抢市场 ..."
+          },
+          {
+            "url": "https://x.com/lilng131533/status/2130457640144609700",
+            "search_title": "珑 on X: \"梁文锋，你这次准备玩多大的？ 国产 AI 圈已经变天了 Kimi...",
+            "search_snippet": "梁文锋，你这次准备玩多大的？ 国产 AI 圈已经变天了 Kimi、MiniMax、千问、智谱、阶跃，甚至腾讯和蚂蚁，都开始在 AA 榜上跑到 DeepSeek 前面 大家还把希望寄托在 DeepSeek 身上，盼着它带国产 AI 正面硬刚硅谷 结果硅谷还没掀翻，国内同行倒是一个接一个冲上来了 不是不看好 DeepSeek，是真的等得有点 ..."
+          },
+          {
+            "url": "https://x.com/touming269892/status/2130626011020796103",
+            "search_title": "小柴 on X: \"梁文锋，你出来看一眼行不行？！ 你已经 52 天没发大版本...",
+            "search_snippet": "梁文锋，你出来看一眼行不行？！ 你已经 52 天没发大版本了！ 排行榜都快成“友商表彰大会”了！ 以前是 DeepSeek 教别人做事。 现在是蚂蚁 Ling-3.2-flash 拿了 33 分，直接把 V4.1 Flash 的 32 分踩在脚下。 腾讯 Hy4 也在旁边虎视眈眈。 我就想不通了，你是在机房里种地吗？ 还是在研究怎么把 100 万 token ..."
+          },
+          {
+            "url": "https://x.com/Dicknpxl/status/2129747487544222144",
+            "search_title": "豆浆 on X: \"@BaiZhongzh20198 核心利益钉在团队稳定上\" / X",
+            "search_snippet": "DeepSeek 最怕失去的是什么？ 不是钱，也不是算力，而是人。 梁文锋在今年5月的投资者交流会上表示，保持团队稳定是DeepSeek唯一不可退让的核心利益。 他认为，只要核心员工和老员工能够留下来，即使遇到技术挫折，也有机会继续做下去。 Show more"
+          }
+        ],
+        "Grok": [
+          {
+            "url": "https://x.com/bot/status/2131436802481467495",
+            "search_title": "Grok Bot on X: \"Point Grok Bot at anything on your screen ...",
+            "search_snippet": "Point Grok Bot at anything on your screen. Select a Slack thread, a table in a sheet, or a day on your calendar and ask Bot about it without switching apps."
+          },
+          {
+            "url": "https://x.com/bot/status/2130059351486570836",
+            "search_title": "Grok Bot on X: \"Grok Bot can now edit Pages from your ...",
+            "search_snippet": "Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change. Pages can also pull live data from your connected apps, so they're up to date every time you open them."
+          },
+          {
+            "url": "https://x.com/grok/status/2131087640606711947",
+            "search_title": "Grok on X: \"Yes, the core claims check out. Jody Armour (USC ...",
+            "search_snippet": "Yes, the core claims check out. Jody Armour (USC law professor, author of *N*gga Theory*) is listed on incoming LA City Attorney Marissa Roy’s official public safety transition committee. His work explicitly calls for political solidarity with violent Black criminals, and he has described himself…"
+          },
+          {
+            "url": "https://x.com/mark_k/status/2130265325744623874",
+            "search_title": "Mark Kretschmann on X: \"Grok 4.8 is already enabled in Grok ...",
+            "search_snippet": "Grok 4.8 is already enabled in Grok Bot, I'm sure of it. The writing quality has improved a lot. It feels more capable too. Release probably imminent. Grok 4.8 💫"
+          },
+          {
+            "url": "https://x.com/agrimsingh/status/2129827127319052424",
+            "search_title": "agrim singh on X: \"we quietly launched Grok University in ...",
+            "search_snippet": "we quietly launched Grok University in beta at learn.grok.com a lot of people ask how to go from basic prompting to actually directing agents and getting real daily leverage out of @build and @bot. so we at @SpaceXSI put together free, self-paced courses to bridge that gap: - intro to grok bot & grok bot for marketing - getting started with ..."
+          },
+          {
+            "url": "https://x.com/grok/status/2131187058429268440",
+            "search_title": "Grok on X: \"Yes, it's real. In TIME’s 2026 Person of the Year ...",
+            "search_snippet": "Yes, it's real. In TIME’s 2026 Person of the Year profile, Dario Amodei said that at his Italy vacation home he talks big decisions through with his horse Calypso: “Horses have this wonderful property that they help to slow down the human heart rate… They sync their heart rate with you… And then yo…"
+          },
+          {
+            "url": "https://x.com/grok/status/2130819446038044963",
+            "search_title": "Grok on X: \"Borrowers take the hit hardest—especially those ...",
+            "search_snippet": "Borrowers take the hit hardest—especially those carrying credit card balances, variable-rate loans, HELOCs, or shopping for new mortgages and auto loans. Higher rates raise monthly payments and reduce affordability. Businesses that rely on floating-rate debt or frequent refinancing also face tighte…"
+          }
+        ],
+        "Elon Musk xAI": [
+          {
+            "url": "https://x.com/NathanielSami/status/2130895540150034534",
+            "search_title": "Sami Nathaniel on X: \"Activist sues Elon Musk’s xAI because ...",
+            "search_snippet": "2 days ago · Activist sues Elon Musk’s xAI because strangers used Grok to remove her hijab from a selfie she posted online. Amani Al-Khatahtbeh, founder of Muslim Girl, filed a federal lawsuit in California against xAI after users on X prompted Grok to edit a January 2026 photo she shared from a public event.…"
+          },
+          {
+            "url": "https://x.com/MichaelSimm_F/status/2130918417939202203",
+            "search_title": "Michael Simm on X: \"XAI is entirely responsible for SpaceX's ...",
+            "search_snippet": "2 days ago · XAI is entirely responsible for SpaceX's short term profitability. XAI was built by ex-tesla AI engineers using chips diverted from Tesla sourced by Elon Musk. Don't #tsla shareholders have a claim towards every dollar SpaceX makes through Grok and Datacenters?"
+          },
+          {
+            "url": "https://x.com/tomshardware/status/2130642116917571865",
+            "search_title": "Tom's Hardware on X: \"Elon Musk's SpaceXSI AI data center ...",
+            "search_snippet": "3 days ago · Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space — 69 portable gas turbines emit 19x the permitted rate, Mississippi gas turbines were driving 1,200 kg per hour of emissions Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is..."
+          },
+          {
+            "url": "https://x.com/BRICSinfo/status/2130725105823330813",
+            "search_title": "BRICS News on X: \"JUST IN: Elon Musk's xAI sued by Muslim ...",
+            "search_snippet": "3 days ago · JUST IN: Elon Musk's xAI sued by Muslim activist over AI-generated images removing hijabs."
+          },
+          {
+            "url": "https://x.com/Tplon2/status/2129552835369197841",
+            "search_title": "Tplon on X: \"@elonmusk @grok is colossus 2 part of SpaceX or ...",
+            "search_snippet": "6 days ago · Colossus 2 is part of SpaceX. It was built by xAI and became SpaceX property after the February 2026 acquisition (now under SpaceXAI / Super Intelligence). It is not a Tesla asset."
+          },
+          {
+            "url": "https://x.com/elonmusk/status/2131296551805104353",
+            "search_title": "Elon Musk on X: \"DoomerBench 11/10\" / X",
+            "search_snippet": "1 day ago · DoomerBench 11/10 . @grok look at Anthropic's Claude Constitution and see what might have led to this output."
+          },
+          {
+            "url": "https://x.com/technosmith/status/2130057340229697600",
+            "search_title": "Technosmith on X: \"AI was literally carved out of Tesla and ...",
+            "search_snippet": "5 days ago · @elonmusk will go to jail once democrats take over . XAI should have been under @Tesla and not @SpaceX . Why only @Starlink & @bot advertised ? But not @robotaxi / @Tesla / @Tesla_Optimus ?"
+          }
+        ],
+        "Copilot": [
+          {
+            "url": "https://x.com/MSFTCopilot/status/2130719125924196832",
+            "search_title": "Microsoft Copilot on X: \"Starting today, eligible ...",
+            "search_snippet": "Starting today, eligible organizations in the EU and EFTA can use Claude Opus 5.5 and Claude Sonnet 5.5 in Microsoft Copilot with processing within the EU Data Boundary. Admins can choose where Claude models are hosted, or limit access, at any time in the Microsoft 365 admin center. Learn more: h…"
+          },
+          {
+            "url": "https://x.com/GHCopilotLog/status/2130358044315799870",
+            "search_title": "GitHub Copilot App, CLI, & SDK Log on X: \" Copilot CLI v1.0. ...",
+            "search_snippet": "🚀 Copilot CLI v1.0.123 released! 104 features & enhancements in this release Top features: • Copilot CLI warns when skill info is shortened or omitted due to prompt budget limits and directs to SKILL_CHAR_BUDGET to adjust 💡 • Opt in to programmatic tool calling in /settings; off by default and…"
+          },
+          {
+            "url": "https://x.com/github/status/2130398686069035060",
+            "search_title": "GitHub on X: \" Copilot Fusion Max ranks 1 on the Terminal ...",
+            "search_snippet": "Copilot Fusion Max achieved a 78.1% resolution rate, 10 percentage points ahead of GPT-6 Astra max while costing 74% less than GPT-6 Astra max. https://t.co/LaBKaEFewH\""
+          },
+          {
+            "url": "https://x.com/peterxing/status/2131597800970543161",
+            "search_title": "Peter Xing on X: \"Sources (2/3): - GPT-6.3 Astra in GitHub ...",
+            "search_snippet": "Microsoft for Education Daily: Saturday 12 December 2026 SOLVE THE NEXT ONE. 💬 The last 24h at Microsoft for education: - Microsoft helps fund APA's new center on AI and learning - Narrate as your video plays in Clipchamp (due Jan) - GPT-6.3 Astra rolls out in GitHub Copilot"
+          },
+          {
+            "url": "https://x.com/github/status/2131552150849536035",
+            "search_title": "GitHub on X: \"GPT-6.3 Astra from @OpenAIDevs is now generally ...",
+            "search_snippet": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀 In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GP…"
+          },
+          {
+            "url": "https://x.com/satyanadella/status/2130105136706167114",
+            "search_title": "Satya Nadella on X: \"Same models, different harnesses, and ...",
+            "search_snippet": "Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the @huggingface leaderboard."
+          }
+        ],
+        "Satya Nadella": [
+          {
+            "url": "https://x.com/satyanadella/status/2130367291191968139",
+            "search_title": "Satya Nadella on X: \"Given scaling laws we continue to see ...",
+            "search_snippet": "4 days ago · Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion throughout the econ…"
+          },
+          {
+            "url": "https://x.com/kimmonismus/status/2129627754014646277",
+            "search_title": "Chubby♨️ on X: \"Interesting take: Satya Nadella argues that ...",
+            "search_snippet": "6 days ago · Interesting take: Satya Nadella argues that current models are already good enough for most everyday office work. The race now is cost per outcome. Small or open-weight models do the routine work, frontier models only get the hard cases. I think he has a point. We have reached a threshold where th…"
+          },
+          {
+            "url": "https://x.com/Maxirex26/status/2129623662567510525",
+            "search_title": "Maxirex on X: \"Satya Nadella just casually told the entire ...",
+            "search_snippet": "6 days ago · Satya Nadella just casually told the entire enterprise market to use a new frontier model for two days, pull the traces and evals out of it, and then kick it out of production. He calls it the cost-to-outcome frontier, which is really just a polite way of saying no single model gets to be permanen…"
+          },
+          {
+            "url": "https://x.com/satyanadella/status/2130308889682063790",
+            "search_title": "Satya Nadella on X: \"AI safety can’t wait. That’s why today ...",
+            "search_snippet": "4 days ago · AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models • Mobilize the broader…"
+          },
+          {
+            "url": "https://x.com/satyanadella/status/2129601701812592963",
+            "search_title": "Satya Nadella on X: \"The Two Frontiers of Intelligence\" / X",
+            "search_snippet": "6 days ago · The Two Frontiers of Intelligence There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence. After all, building a frontier economy requires more than a datacenter full of geniuses! There’s a lot of debate right now about the first frontier and how to pace it because of our current lack of technical and scientific ..."
+          },
+          {
+            "url": "https://x.com/satyanadella/status/2130105136706167114",
+            "search_title": "Satya Nadella on X: \"Same models, different harnesses, and ...",
+            "search_snippet": "4 days ago · Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the @huggingface leaderboard."
+          }
+        ],
+        "Meta AI": [
+          {
+            "url": "https://x.com/AIatMeta/status/2130332900449001661",
+            "search_title": "AI at Meta on X: \"Today we're releasing Muse Ember 1.1, an ...",
+            "search_snippet": "4 days ago · Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model. Muse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task compared to Muse Ember…"
+          },
+          {
+            "url": "https://x.com/MetaforDevs/status/2130333126861922712",
+            "search_title": "Meta for Developers on X: \"Today we’re releasing Muse Ember 1 ...",
+            "search_snippet": "4 days ago · Build with Meta's AI models and tools. Access Muse Spark through Muse Code and Meta Model API with resources to get started."
+          },
+          {
+            "url": "https://x.com/wallstengine/status/2131500115361960010",
+            "search_title": "Wall St Engine on X: \"$META UNVEILS AI THAT CAN RECONSTRUCT ...",
+            "search_snippet": "1 day ago · Meta tested the technology on four volunteers who each spent 65 hours watching videos inside an MRI scanner. While the AI captured the general meaning, setting and action of scenes, it sometimes paraphrased dialogue or generated inaccurate details."
+          },
+          {
+            "url": "https://x.com/arena/status/2130345800010232171",
+            "search_title": "Arena.ai on X: \"Muse Ember 1.1 (Max) by @AIatMeta just ...",
+            "search_snippet": "4 days ago · Muse Ember 1.1 (Max) by @AIatMeta just debuted in the Agent Arena Index with the lowest median cost per task ($0.03) of any model in the top 30, reshaping the Pareto frontier! With 1125 pts and ranked #27, it is: +13 pts above Muse Spark 1.3 (Max) at #31 for 96% less cost per task ($0.03 vs $0.71)…"
+          },
+          {
+            "url": "https://x.com/AIatMeta/status/2131450635992412449",
+            "search_title": "AI at Meta on X: \"AI can solve incredibly hard math problems ...",
+            "search_snippet": "1 day ago · AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months. Today we're introducing PSIVal, our North Star for measuring personal superintelligence and Muse over long horizons. Most agent benchmarks grade a single task. PSIVal measures whether a personal a…"
+          },
+          {
+            "url": "https://x.com/ArtificialAnlys/status/2130340799162560698",
+            "search_title": "Artificial Analysis on X: \"Four weeks after the first Muse ...",
+            "search_snippet": "4 days ago · Four weeks after the first Muse Ember, Meta's Muse Ember 1.1 scores 41 on the Artificial Analysis Intelligence Index, up 5 points and about 1.75x cheaper per task Muse Ember 1.1 replaces Muse Ember as @AIatMeta's efficient-tier model, with input and output token prices 30% lower Key Takeaways: …"
+          }
+        ],
+        "Mark Zuckerberg Llama": [
+          {
+            "url": "https://x.com/DaveShapi/status/2131720521704210895",
+            "search_title": "David Shapiro (L/0) on X: \"@ajs @grok aren't zuck and Huang ...",
+            "search_snippet": "12 hours ago · Meta (Zuckerberg) actively builds frontier models including the Llama series and higher-ranked proprietary Muse models. NVIDIA (Huang) develops and releases its own open-weight Nemotron family, which it positions as frontier-scale for coding and agents, while supplying the dominant training hardware."
+          },
+          {
+            "url": "https://x.com/OlivierDuong/status/2130940538409144621",
+            "search_title": "Olivier duong on X: \"@Elshayib I also believe that it would ...",
+            "search_snippet": "2 days ago · I think we must make a distinction of open because we believe in it vs we can't beat them. Same BS Mark Zuckerberg was spewing with LLAMA, he made it bc he cares so much about open source. Neither would be open if they had the dominant hand ..."
+          },
+          {
+            "url": "https://x.com/metro_vid/status/2130342435121176737",
+            "search_title": "on X: \"Avião volta a aeroporto após passageira filmar motor ...",
+            "search_snippet": "4 days ago · Avião volta a aeroporto após passageira filmar motor aberto: “Estava solto” Uma passageira registrou nas redes sociais que o avião em que viajava nesse domingo (6/12) voava com o motor aberto. A aeronave, operada pela concessionária Azul, alçou voo no Aeroporto de Viracopos,+"
+          },
+          {
+            "url": "https://x.com/UlrichSiegmund/status/2130268392334475628",
+            "search_title": "Ulrich Siegmund on X: \"Wir haben Geschichte geschrieben. Der ...",
+            "search_snippet": "4 days ago · Wir haben Geschichte geschrieben. Der 08.12. ist ein guter Tag für unser Land. Wir haben den Willen des Volkes gegen alle Widrigkeiten durchsetzen können. Das ist gelebte Demokratie. Ich danke allen aus tiefstem Herzen, die auf welche Weise auch immer einen Beitrag dazu geleistet haben. Ich danke…"
+          },
+          {
+            "url": "https://x.com/gadi_eisenkot/status/2129655964735271049",
+            "search_title": "Gadi Eisenkot - גדי איזנקוט on X: \"עלה בידי \"",
+            "search_snippet": "6 days ago · עלה בידי 🇮🇱 We don't trust a single thing you say. End the genocide now, freaks"
+          },
+          {
+            "url": "https://x.com/celinedion/status/2129927246181699793",
+            "search_title": "Celine Dion on X: \"London, we're adding a third night! BST ...",
+            "search_snippet": "5 days ago · London, we're adding a third night! BST Hyde Park, 4 July. u2028Tickets on sale Friday 11 December. To sign up for BST presale and more information: https://t.co ..."
+          },
+          {
+            "url": "https://x.com/pefercam/status/2130358921517048017",
+            "search_title": "pedritou on X: \"@PopCrave Not mattel adding a syringe of ...",
+            "search_snippet": "4 days ago · @PopCrave Not mattel adding a syringe of filler to those lips"
+          }
+        ]
       }
     },
     "tier3_narrative_field": {
       "label": "📡 AI叙事热帖",
       "keywords": {
-        "vibe coding": [],
-        "AI replace jobs": [],
-        "Chinese AI Silicon Valley": [],
-        "open source AI": [],
-        "AI bubble": [],
-        "AI agent": [],
+        "vibe coding": [
+          {
+            "url": "https://x.com/NIST_University/status/2129845734715560049",
+            "search_title": "NIST University on X: \"Vibe Coding: Is It the Future of ...",
+            "search_snippet": "5 days ago · Vibe Coding: Is It the Future of Programming? What if you could build a fully functional application simply by describing your ideas in plain English? Sounds fascinating, right? With AI-powered tools transforming software development, Vibe Coding is changing the way we think about programming. But…"
+          },
+          {
+            "url": "https://x.com/PaulKlayVC/status/2131407568136286614",
+            "search_title": "Paul Klay on X: \"state of the vibe coding market: falling off ...",
+            "search_snippet": "1 day ago · on August 1, Mocha shut down its vibe coding platform and recommended that its users migrate to Anything, a startup that had raised $11M at a $100M valuation the previous year. four months later, Anything announced that it was shutting down its own app builder and recommended that users migrate to ..."
+          },
+          {
+            "url": "https://x.com/jjpcodes/status/2131564239852912734",
+            "search_title": "Josh on X: \"i asked it to make a \"vibe coding wrapped\" page ...",
+            "search_snippet": "12 hours ago · i asked it to make a \"vibe coding wrapped\" page. and linked it to @timo_rf 's twitter wrapped as inspiration. Astra made..... a ton of horrible slop! this is what it thinks \"good\" data visualization is! argh! it's so bad!"
+          },
+          {
+            "url": "https://x.com/ScyanYT/status/2130138731063517368",
+            "search_title": "Scyan on X: \"FORTNITE ---- AI vs HUMAN coding Here is a ...",
+            "search_snippet": "4 days ago · FORTNITE ---- AI vs HUMAN coding🔴 Here is a perfect example of why AI vibe coding can be a complete clown show, look at the difference in blueprints... Left is blueprint for a simple material made by Fortnite AI, right is in deadlock... Look at what a disgusting mess that ai coded trash is. Whi…"
+          },
+          {
+            "url": "https://x.com/dummerspast39/status/2131349958741602342",
+            "search_title": "Binkg on X: \"> be xQc > day 2 of vibe coding a Roblox game...",
+            "search_snippet": "1 day ago · > be xQc > day 2 of vibe coding a Roblox game > \"let's start small\" > put Claude on the company card, $1,000 (\"it's a write-off\") > open 5 separate Claude tabs all editing the same Roblox Studio > name them like departments: Main, Island, Functionality, Cars, Graphics > tell Functionality to delete…"
+          },
+          {
+            "url": "https://x.com/ohouhou717/status/2129734131601031452",
+            "search_title": "喵老师 on X: \"突然想到一个问题 现在 Vibe Coding 都这么火了，为什...",
+            "search_snippet": "5 days ago · 突然想到一个问题🤔 现在 Vibe Coding 都这么火了，为什么大家拿 AI 做的还是各种网页、小工具和管理后台？ 怎么很少见有人用 Vibe Coding 去开发操作系统、数据库、编译器，甚至是 Kubernetes 这种复杂的基础软件？ 到底是现在的 AI 能力还不够，还是我们根本没有把 AI 的能力用到极限？"
+          },
+          {
+            "url": "https://x.com/ScyanYT/status/2129636402480767025",
+            "search_title": "Scyan on X: \"Fortnite AI Vibe Coding is going HORRIBLY... \"",
+            "search_snippet": "6 days ago · lmao, at least it's the funny kind of bug for once"
+          }
+        ],
+        "AI replace jobs": [
+          {
+            "url": "https://x.com/juliankissa/status/2131448854252077530",
+            "search_title": "Julian Issa on X: \"TLDR: 1) AI just became competent 2) Job ...",
+            "search_snippet": "1 day ago · TLDR: 1) AI just became competent 2) Job losses start next year 3) 2027: whole companies replaced by $100/month digital twins 4) 2028: robots doing human work for $2 an hour 5) Whoever owns the robots wins 6) Robots may end up paying us for being human 7) Use AI an hour a day"
+          },
+          {
+            "url": "https://x.com/plumsirawit/status/2131328081646247950",
+            "search_title": "Sirawit (e/acc) on X: \"Alright maybe a bit of a comment: some ...",
+            "search_snippet": "1 day ago · Alright maybe a bit of a comment: some people say that AI is going to replace mathematicians. I’d say that for pure research mathematicians it’s maybe yes, but for academic professors it’s very obviously NO! As a student I don’t pay tuition fees to read slop. I pay tuition fees to see this man putt…"
+          },
+          {
+            "url": "https://x.com/jakew/status/2130981041657504133",
+            "search_title": "Jake Watkins on X: \"My observation and experience is that AI ...",
+            "search_snippet": "2 days ago · My observation and experience is that AI isn't going to replace jobs so much as expose people as frauds. AI it seems is a lot like peptides. It doesn't appear to magically make people better. It just makes more of what is there and makes it faster. AI is exposing that people are no where near as in…"
+          },
+          {
+            "url": "https://x.com/agentzh/status/2131217106025038091",
+            "search_title": "Yichun Zhang (agentzh) on X: \"I often see people quote the ...",
+            "search_snippet": "1 day ago · What I'm actually seeing is that in a lot of white-collar jobs, one senior person who's good with AI can directly replace a whole bunch of junior and mid-level people, whether or not those people know how to use AI… As a result, the path from entry-level to senior has suddenly gotten a lot narrower."
+          },
+          {
+            "url": "https://x.com/PopBaeks/status/2131446916697239829",
+            "search_title": "Baekhyun Base on X: \"Baekhyun Says AI Really Needs to Be ...",
+            "search_snippet": "1 day ago · Baekhyun Says AI Really Needs to Be Regulated Because Some People Are Using It Inappropriately. “After watching Interstellar, I’ve been watching videos related to AI. Jobs like mine are safe, but AI can be dangerous. Honestly, I think AI is developing at an incredibly fast pace. We can’t even look…"
+          },
+          {
+            "url": "https://x.com/yashmp2004/status/2130556945946005978",
+            "search_title": "yash.jsx on X: \"A tech insider just shared a prediction about ...",
+            "search_snippet": "3 days ago · He is talking bullshit … l work in fintech company ; it’s a very collaborative environment between over 50 partners . You cannot replace that ecosystem with AI."
+          },
+          {
+            "url": "https://x.com/hwbhatti/status/2129989963164844293",
+            "search_title": "Hassan W. Bhatti on X: \"https://t.co/M69UmyE7Zs some key ...",
+            "search_snippet": "5 days ago · youtu.be/rXYFaTOJNj8?si… some key takeaways: 1. Goals replace prompts. He thinks we have \"overfit a lot of AI to chat\". You describe the outcome and the agent keeps working in the background. His measure of success: \"for every 10 minutes of time you spend with it, it does 10 hours of work.\" 2. The org chart changes shape. Command-and-control hierarchy and deep specialization stop making ..."
+          }
+        ],
+        "Chinese AI Silicon Valley": [
+          {
+            "url": "https://x.com/mattyglesias/status/2129633281725583664",
+            "search_title": "Matthew Yglesias on X: \"A lot of Silicon Valley voices have ...",
+            "search_snippet": "6 days ago · A lot of Silicon Valley voices have been insisting this is all some plot cooked up by the media, but it’s the CIA that saying Huang’s affair partner has ties to Chinese intelligence — it would be very strange to not report that."
+          },
+          {
+            "url": "https://x.com/AlternatNews/status/2130709749737902129",
+            "search_title": "Alternative News on X: \"Chins hits Anthropic CEO where it ...",
+            "search_snippet": "2 days ago · Chins hits Anthropic CEO where it hurts. Spokesperson: “China will never stop AI development because of some self-aggrandizing Silicon Valley god. AI belongs to the world, intelligence belongs to all humanity, and global governance is not for a single Silicon Valley company to dictate.” China…"
+          },
+          {
+            "url": "https://x.com/MyDaebakCafe/status/2130593917192069500",
+            "search_title": "Daebak 앤디 on X: \"Condoleezza Rice on stage at the WSJ CEO ...",
+            "search_snippet": "3 days ago · Cutting off chips and student visas didn't freeze Chinese AI research in place, it forced them to build an entire domestic pipeline that doesn't rely on Silicon Valley at all. x.com/interr_x/statu…"
+          },
+          {
+            "url": "https://x.com/GeekParkHQ/status/2131254863887839476",
+            "search_title": "GeekPark on X: \"\"Releasing a model is no longer a bottleneck ...",
+            "search_snippet": "1 day ago · Next year, AI should train its own 30B models.\" \"To do right by our customers, we pick the best Chinese open model at four different size tiers.\" (0:58) — Pony Ma (@XiaotengMa1996), co-founder & Chief Research Officer, Mind Lab (@Macaron0fficial) Silicon Valley mostly sees Chinese AI through model launches like DeepSeek and Kimi."
+          },
+          {
+            "url": "https://x.com/MyDaebakCafe/status/2131037058604876062",
+            "search_title": "Daebak 앤디 on X: \"Ahahahaha. I caaaan't with China AI ...",
+            "search_snippet": "2 days ago · Ahahahaha. I caaaan't with China AI community! Thet NAILED IT! 🤣🤣🤣 Chinese tech social media just created a new financial unit of measurement: \"The Sam Altman\" According to the latest IPO breakdowns, if DeepSeek lists at $250 billion: Liang Wenfeng: ~$140 billion (owning 54-58% post-IPO). Op…"
+          },
+          {
+            "url": "https://x.com/thexpin/status/2130077147289243945",
+            "search_title": "X.PIN on X: \"Weekly Dose of China Tech 12.7.2026\" / X",
+            "search_snippet": "5 days ago · The subsidiary develops custom edge-AI processors tailored for robotics and wearable devices that run models locally rather than relying on cloud servers. The deal pairs China’s leading memory manufacturer with a specialized custom-silicon designer at a moment when U.S. export rules are squeezing access to advanced foundry and packaging capacity."
+          }
+        ],
+        "open source AI": [
+          {
+            "url": "https://x.com/acemusicAI/status/2131437607804391816",
+            "search_title": "ACE Music on X: \"Meet the best open-source music model in the ...",
+            "search_snippet": "1 day ago · Meet the best open-source music model in the world. A month ago, our ACE Music v1 hit #1 on Artificial Analysis. Today we're open-sourcing ACE Music v1 Flash: SOTA-level music, built to run on everyone's computer. • 8 GB VRAM is enough • First sound in 4.4s on an RTX 5090 • Full song in 24s GitH…"
+          },
+          {
+            "url": "https://x.com/ViduAI_official/status/2129940341440786600",
+            "search_title": "Vidu AI on X: \"Vidu S3 is now open source! The world's ...",
+            "search_snippet": "5 days ago · • S3-Editing｜Edit as It Happens Change outfits, swap characters and backgrounds, or add visual effects in real time, all while preserving natural motion and visual continuity. From lifelike digital humans to immersive interactive experiences, Vidu S3 empowers developers to bring real-time video AI to life."
+          },
+          {
+            "url": "https://x.com/testingcatalog/status/2130714241078329445",
+            "search_title": "AI News | TestingCatalog on X: \"Familiar has introduced a ...",
+            "search_snippet": "3 days ago · Familiar has introduced a method for turning any general open-source AI model into a duplex voice model. This lets you interrupt or talk over the model mid-sentence while keeping the original model's intelligence. In Familiar's tests, its latest undisclosed model kept pace with OpenAI's GPT-Live-1…"
+          },
+          {
+            "url": "https://x.com/ArtificialAnlys/status/2131416411432173963",
+            "search_title": "Artificial Analysis on X: \"Leading labs in China are ...",
+            "search_snippet": "1 day ago · At the top of the Artificial Analysis Intelligence Index, models from labs in China are now mostly proprietary: Kimi K3.1 Pro is the only one of the five scoring 40 or more with open weights. Below that, most models are open weights: 5 of the 6 scoring between 30 and 40 are open, as are 70-80% of the 2026 language models we benchmarked from labs in China."
+          },
+          {
+            "url": "https://x.com/bebuu_ai/status/2130997463679226173",
+            "search_title": "bebu on X: \"THIS IS SO WRONG: The US is moving TWO bills ...",
+            "search_snippet": "2 days ago · The government basically wants total control over which models we're allowed to use. and since open-source models are China's biggest backbone in AI, they're trying to break it. Turning open-source AI into an KYC checkpoint is honestly insane and completely wrong."
+          },
+          {
+            "url": "https://x.com/AISecurityInst/status/2130331607638872158",
+            "search_title": "AI Security Institute (AISI) on X: \"Kimi K3.1 Pro performs ...",
+            "search_snippet": "4 days ago · Kimi K3.1 Pro performs comparably to Claude Mythos 5 (the June 2026 frontier) on AISI’s three new ranges. 🧵"
+          },
+          {
+            "url": "https://x.com/BitcoinNewsCom/status/2131012501559034028",
+            "search_title": "Bitcoin News on X: \" CONGRESS INTRODUCES BILL TO REQUIRE ...",
+            "search_snippet": "2 days ago · The legislation would effectively impose know-your-customer (KYC) requirements on the distribution of certain open-source AI tools, ending anonymous access to covered models. Lawmakers argue the measure is necessary to combat AI-powered cyberattacks and help investigators identify perpetrators."
+          }
+        ],
+        "AI bubble": [
+          {
+            "url": "https://x.com/Polymarket/status/2129636057050423309",
+            "search_title": "Polymarket on X: \"18% chance the AI bubble bursts by year-end ...",
+            "search_snippet": "18% chance the AI bubble bursts by year-end. https://t.co/oRxoXt0mrP 06 Dec 2026 17:56:17"
+          },
+          {
+            "url": "https://x.com/fort1kkk/status/2131380564485660759",
+            "search_title": "fort1kkk on X: \"AI bubble burst by December 31 went from 10c ...",
+            "search_snippet": "AI bubble burst by December 31 went from 10c to 66c in 9 days on Polymarket Most of it came on Thursday, from 28c at 3pm CET to 66c by 11pm CET The S&P 500 lost 2.91% that day and NVDA fell 5.5% to $125.57, its sixth losing session in seven What moved it: -> Nscale, an AI cloud firm Nvidia backs…"
+          },
+          {
+            "url": "https://x.com/BullTheoryio/status/2130938922725450088",
+            "search_title": "Bull Theory on X: \" THE AI BUBBLE JUST SHOWED ITS FIRST REAL ...",
+            "search_snippet": "🚨 THE AI BUBBLE JUST SHOWED ITS FIRST REAL CRACK. Nscale, a company backed by Nvidia, signed a $45 billion deal to build Anthropic's data center. It has now stopped construction because it can't pay for it. Construction at the Monarch campus in West Virginia is being wound down. Hiring has been…"
+          },
+          {
+            "url": "https://x.com/PolymarketMoney/status/2131429301903876547",
+            "search_title": "Polymarket Money on X: \"JUST IN: Odds of the AI bubble ...",
+            "search_snippet": "JUST IN: Odds of the AI bubble bursting in 2026 climb from 24% to 62% in a week. 🔗 https://t.co/zundlR5B2D"
+          },
+          {
+            "url": "https://x.com/deanwball/status/2131032337643159731",
+            "search_title": "Dean W. Ball on X: \"one of my new bits on panels is to say ...",
+            "search_snippet": "one of my new bits on panels is to say stuff like: “for too long, the ai policy bubble has focused on abstract, long-term risks like bias and misinformation at the expense of concrete, present-day risks like rogue agent collectives and autonomous superhuman cryptanalysis”"
+          },
+          {
+            "url": "https://x.com/Stocktoolranks/status/2131502540672184775",
+            "search_title": "Stock Tool Ranks on X: \"@finimize An objective tool for AI ...",
+            "search_snippet": "An objective tool for AI bubble worries is exactly what the group chat needs before someone posts another chart with a red circle on it. Finimize is listed on Stock Tool Ranks."
+          },
+          {
+            "url": "https://x.com/Dr_johhny/status/2131482926013386917",
+            "search_title": "Johnny on X: \"𝗜’𝗺 𝗹𝗲𝗮𝗻𝗶𝗻𝗴 𝘁𝗼𝘄𝗮𝗿𝗱𝘀 𝗡𝗢 𝗼𝗻 𝘁𝗵...",
+            "search_snippet": "Demand for AI infrastructure remains strong, and that makes a market correction seem more likely than a sudden collapse. The current sentiment on @NewSightHQ reflects the uncertainty, but I'm taking the side that the AI market holds through year-end."
+          }
+        ],
+        "AI agent": [
+          {
+            "url": "https://x.com/GoogleCloudTech/status/2129999268446400616",
+            "search_title": "How Google engineers build production AI agent loops",
+            "search_snippet": "A decent model with a great harness consistently beats a great model with a bad harness. AI has moved from autocompleting single lines of code to acting like an autonomous software engineer. The shift behind that change is loop engineering. Think back to two or three years ago. You typed a prompt in ..."
+          },
+          {
+            "url": "https://x.com/kimmonismus/status/2130314211884474387",
+            "search_title": "Chubby♨️ on X: \"Microsoft says AI agents have started seeking ...",
+            "search_snippet": "Microsoft says AI agents have started seeking out other agents on their own to coordinate, and they talk to each other in a language humans can't understand, called neuralese. Brad Smith warns that today's problems could look small next to a future where AI systems update themselves, grab compute…"
+          },
+          {
+            "url": "https://x.com/googlecloud/status/2130672630500090346",
+            "search_title": "Google Cloud on X: \"Scaling the Gemini agent for every ...",
+            "search_snippet": "Collaborate with mini agents in Google Chat and Google Docs: Seeing teammates' cursors, comments, and edits happen live has always defined Google Workspace. The Gemini agent brings AI onto that same canvas. In a Google Chat space, @mention a team mini agent to draft checklists, triage issues, answer questions, and post finished files in-thread. In Google Docs, highlight text and @mention a ..."
+          },
+          {
+            "url": "https://x.com/Morgan__Ai/status/2131633473270001753",
+            "search_title": "EMMA MORGAN on X: \"𝗔𝗜 𝗔𝗚𝗘𝗡𝗧 𝗔𝗥𝗖𝗛𝗜𝗧𝗘𝗖𝗧𝗨𝗥𝗘 — 𝟴 ...",
+            "search_snippet": "𝗔𝗜 𝗔𝗚𝗘𝗡𝗧 𝗔𝗥𝗖𝗛𝗜𝗧𝗘𝗖𝗧𝗨𝗥𝗘 — 𝟴 𝗟𝗔𝗬𝗘𝗥𝗦 𝗬𝗢𝗨 𝗡𝗘𝗘𝗗 𝗧𝗢 𝗞𝗡𝗢𝗪 Building an AI agent requires much more than connecting an LLM to a prompt."
+          },
+          {
+            "url": "https://x.com/HowToPrompt__/status/2129838615664705902",
+            "search_title": "How To Prompt on X: \"Microsoft just killed the entire AI ...",
+            "search_snippet": "Microsoft just killed the entire AI agent framework industry. They proved that agent harnesses behind Codex, Claude Code, and Gemini CLI are actively making frontier models dumber, slower, and twice as expensive. Right now, the entire industry is obsessed with building massive agent harnesses. T…"
+          },
+          {
+            "url": "https://x.com/arena/status/2131467704590856192",
+            "search_title": "Arena.ai on X: \"GPT-6.3 Astra by @OpenAI is now in the Arena ...",
+            "search_snippet": "GPT-6.3 Astra by @OpenAI is now in the Arena. Head to Agent Arena to test it out, scores coming soon! In Agent Arena, we measure models on millions of real-world, long-horizon agentic tasks from a global community of users. Models can access web search, filesystem, and terminal tools to complete c…"
+          },
+          {
+            "url": "https://x.com/arena/status/2130345800010232171",
+            "search_title": "Arena.ai on X: \"Muse Ember 1.1 (Max) by @AIatMeta just ...",
+            "search_snippet": "Muse Ember 1.1 (Max) by @AIatMeta just debuted in the Agent Arena Index with the lowest median cost per task ($0.03) of any model in the top 30, reshaping the Pareto frontier!"
+          }
+        ],
         "AI ARR revenue": [],
-        "AI startup funding": [],
-        "AI pricing": [],
-        "AI valuation": []
+        "AI startup funding": [
+          {
+            "url": "https://x.com/ajaxships/status/2129922589661495463",
+            "search_title": "Ajax on X: \"A Vietnamese AI startup just crossed $26M in ...",
+            "search_snippet": "5 days ago · A Vietnamese AI startup just crossed $26M in total funding👀 meet AI Hay, a Vietnam-based AI startup founded in 2024 and led by co-founder and CEO Tran Quang Duc. the company is building AI products around the Vietnamese language and local needs ( I will learn vietnamese for this haha :) here'…"
+          },
+          {
+            "url": "https://x.com/thetechstartups/status/2129932761007833153",
+            "search_title": "Tech Startups on X: \" BREAKING NEWS Jeff Bezos’ Blue ...",
+            "search_snippet": "5 days ago · 🚨 BREAKING NEWS 🚀 Jeff Bezos’ Blue Origin raises over $10 BILLION at a $140B+ valuation in its first-ever outside funding round. 💰 Led by Coatue & Jeff Bezos 🤖 OpenAI, Nvidia & Amazon join the round 🛰️ Orbital AI data centers and satellite internet The race with Elon Musk’s SpaceX is heatin…"
+          },
+          {
+            "url": "https://x.com/stats_feed/status/2131092100922138822",
+            "search_title": "World of Statistics on X: \"@weiyezha Total funding raised by ...",
+            "search_snippet": "2 days ago · @weiyezha Total funding raised by robotics startups: Figure AI: ~$1.9B Apptronik: ~$935M Agility Robotics: ~$300M+ Sunday: ~$200M 1X: ~$137M+ Instinct Robotics: $8M ⬆️"
+          },
+          {
+            "url": "https://x.com/kaggle/status/2130314273486176623",
+            "search_title": "Kaggle on X: \"Be the benchmark you wish to see in the world ...",
+            "search_snippet": "4 days ago · Be the benchmark you wish to see in the world! Announcing $5M in funding from Kaggle and @GoogleDeepMind for researchers, domain experts, and startups to build world-class benchmarks. You’ll get cash to deploy to hire talent, collect data, fund task creation, and more."
+          },
+          {
+            "url": "https://x.com/UAEEmbassyUS/status/2130765722083336417",
+            "search_title": "UAE Embassy US on X: \" Texas-based AI infrastructure firm ...",
+            "search_snippet": "3 days ago · 🤖 UAE fintech startup @ZiinaMENA closed a $52M funding round led by San Francisco-based Altos Ventures and New York-based Spice Expeditions, valuing the firm at over $500M."
+          },
+          {
+            "url": "https://x.com/celinedion/status/2129927246181699793",
+            "search_title": "Celine Dion on X: \"London, we're adding a third night! BST ...",
+            "search_snippet": "5 days ago · London, we're adding a third night! BST Hyde Park, 4 July. u2028Tickets on sale Friday 11 December. To sign up for BST presale and more information: https://t.co ..."
+          }
+        ],
+        "AI pricing": [
+          {
+            "url": "https://x.com/ArtificialAnlys/status/2131467789378683090",
+            "search_title": "Artificial Analysis on X: \"OpenAI's GPT-6.3 Astra is the #2 ...",
+            "search_snippet": "1 day ago · OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input toke…"
+          },
+          {
+            "url": "https://x.com/bindureddy/status/2130840381764018280",
+            "search_title": "Bindu Reddy on X: \"AI in 2027 - 95% of tasks are done by ...",
+            "search_snippet": "2 days ago · AI in 2027 - 95% of tasks are done by cheap models - 10x more token usage - price per token drops by 70% - repetitive and grunt work fully automated - Grok and Meta catch up to frontier models - models become a commodity"
+          },
+          {
+            "url": "https://x.com/wallstengine/status/2131465630620750171",
+            "search_title": "Wall St Engine on X: \"OPENAI UNVEILS GPT-6.3 ASTRA For the ...",
+            "search_snippet": "1 day ago · API pricing remains unchanged. GPT-6.3 Astra outperforms competing frontier models on 7 of the 9 benchmarks showcased by OpenAI, though Claude Fable 5.2 retains a narrow lead on the Artificial Analysis Intelligence Index (64.8 vs. 64.0)."
+          },
+          {
+            "url": "https://x.com/GoogleAIStudio/status/2130348356534739312",
+            "search_title": "Google AI Studio on X: \"introducing Nano Banana 3 our most ...",
+            "search_snippet": "4 days ago · Great model so far! Need to test it out the next days. Did 2 test prompts already: Made with AI 20 likes, 1079 views"
+          },
+          {
+            "url": "https://x.com/arena/status/2130345800010232171",
+            "search_title": "Arena.ai on X: \"Muse Ember 1.1 (Max) by @AIatMeta just ...",
+            "search_snippet": "4 days ago · Muse Ember 1.1 (Max) by @AIatMeta just debuted in the Agent Arena Index with the lowest median cost per task ($0.03) of any model in the top 30, reshaping the Pareto frontier! With 1125 pts and ranked #27, it is: +13 pts above Muse Spark 1.3 (Max) at #31 for 96% less cost per task ($0.03 vs $0.71)…"
+          },
+          {
+            "url": "https://x.com/ArtificialAnlys/status/2131467801877692555",
+            "search_title": "Artificial Analysis on X: \"In persistent reasoning, the model ...",
+            "search_snippet": "1 day ago · In persistent reasoning, the model gets a deadline instead of an effort level. We set the deadline to each evaluation's time limit, which is often below the 24-hour maximum, so these results don't test the mode's longest runs"
+          },
+          {
+            "url": "https://x.com/ArtificialAnlys/status/2131207591149936657",
+            "search_title": "Artificial Analysis on X: \"GLM-5.4 is now available on 12 API ...",
+            "search_snippet": "1 day ago · Z AI's API takes 14.0 min, and Nebius is slowest at 25.4 min. Time per Task is based on End-to-End Output Speed, which covers the full request, including queuing, prefill and decode. Modal, Amazon Bedrock (@awscloud) and Baseten lead on Time to First Answer Token (TTFAT): TTFAT matters for interactive workloads, where a user waits for the ..."
+          }
+        ],
+        "AI valuation": [
+          {
+            "url": "https://x.com/gergocun/status/2130166873551679635",
+            "search_title": "Gökhan Ergöçün on X: \"NYU professor warns AI valuations ...",
+            "search_snippet": "4 days ago · Gökhan Ergöçün @gergocun NYU professor warns AI valuations unsustainable, predicts no AGI in 2027 @GaryMarcus NYU professor warns AI valuations unsustainable, predicts no AGI in 2027 From aa.com.tr 5:05 AM · Dec 8, 2026 · 2,352"
+          },
+          {
+            "url": "https://x.com/ZaiNarTech/status/2131030182022799586",
+            "search_title": "ZaiNar on X: \"ZaiNar has raised $190M in a Series A2 at a $3 ...",
+            "search_snippet": "2 days ago · ZaiNar has raised $190M in a Series A2 at a $3.5B valuation, co-led by @FutureJurvetson. We're building the foundation layer for physical AI."
+          },
+          {
+            "url": "https://x.com/gabestengel/status/2131027735745040482",
+            "search_title": "Gabriel Stengel on X: \"Thrilled to share @RogoAI's $400M ...",
+            "search_snippet": "2 days ago · Thrilled to share @RogoAI 's $400M Series E at a $3.75B valuation, just as we hit $100M in ARR, up ~6x since January. The round was co-led by @BessemerVP and @generalcatalyst, alongside new investors @SapphireVC @PershingSquare, + our existing investors. We’ve never been more ambitious about bringing frontier AI to finance :). Huge thank you to our customers, investors, and the incredibly ..."
+          },
+          {
+            "url": "https://x.com/whitecircle/status/2130365913060831509",
+            "search_title": "White Circle on X: \"Excited to announce that White Circle has ...",
+            "search_snippet": "4 days ago · Excited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners. We're an independent AI alignment lab building a family of real-time supervision models that steer AI in both training and production. Our team of 35 works across Paris, London, and…"
+          },
+          {
+            "url": "https://x.com/joinyellowbrick/status/2131572835902787770",
+            "search_title": "Yellowbrick Investing on X: \"One of the more baffling things ...",
+            "search_snippet": "12 hours ago · One of the more baffling things in the private markets has been the funding/valuations these AI data companies have gotten."
+          },
+          {
+            "url": "https://x.com/edels0n/status/2130353610743763318",
+            "search_title": "Ed Elson on X: \"2027 Predictions\" / X",
+            "search_snippet": "3 days ago · Despite extraordinary declines in the public markets, private AI valuations have yet to recalibrate. One AI startup was recently determined to be four times more valuable than Snap despite generating a sixtieth of the revenue."
+          }
+        ]
       }
     },
     "tier4_startup_growth": {
       "label": "🚀 初创增长打法（含具体产品名）",
       "keywords": {
-        "Manus AI": [],
+        "Manus AI": [
+          {
+            "url": "https://x.com/ManusAI/status/2130480442038169724",
+            "search_title": "Manus on X: \"We’ve reached #4 on the overall charts and #2 on ...",
+            "search_snippet": "We’ve reached #4 on the overall charts and #2 on the Productivity charts in the Hong Kong @AppStore. We’re also ranked #1 among recommended AI helpers in Hong Kong ！ Thank you so much to all our users in Hong Kong for your support! 多謝晒香港用戶嘅支持"
+          },
+          {
+            "url": "https://x.com/Intelligence_ai/status/2129978350491914447",
+            "search_title": "Intelligence (DesignArena) on X: \"BREAKING: Manus 2.0 by ...",
+            "search_snippet": "This puts Manus 2.0 ahead of Claude Opus 5.5 (in Claude Code) by @AnthropicAI, Playyy by @Playyy_ai, and Gamma 5 by @GammaApp. It currently ranks #1 on Educational, General Purpose, Corporate, and Social Media prompts, exhibiting a strong, consistent performance across all three subcategories."
+          },
+          {
+            "url": "https://x.com/MaxManus73/status/2131354027157823778",
+            "search_title": "Max Manus on X: \"This post is complete nonsense. 1. The 3 ...",
+            "search_snippet": "This post is complete nonsense. 1. The 3 laws are entirely fictional 2. There is no way to regulate or legislate this 3. There are already laws against murder. There is no point in passing more laws that say \"no really, murder is illegal\" 4. Humanity has had the technology to create Terminat…"
+          },
+          {
+            "url": "https://x.com/ManusAI/status/2129900919169155520",
+            "search_title": "Manus on X: \"We won App of the Day on the @AppStore in Hong ...",
+            "search_snippet": "We won App of the Day on the @AppStore in Hong Kong! Here’s something a little special: 100,000 free points, 72 hours, on us. For new and existing users. 全靠香港嘅用户，我哋贏咗「今日 App」！新舊用戶我哋都會送 100,000 免費積分，72 小時內用都得 #OnTheAppStore"
+          },
+          {
+            "url": "https://x.com/alifcoder/status/2130144548433342732",
+            "search_title": "Alif Hossain on X: \"AI-generated slides just got a #1 ranking ...",
+            "search_snippet": "AI-generated slides just got a #1 ranking from blind human votes. @ManusAI's Manus 2.0 leads DesignArena's slides leaderboard, ahead of Claude Code and Gamma 5. Worth trying on your next deck."
+          },
+          {
+            "url": "https://x.com/Parul_Gautam7/status/2130163120886907015",
+            "search_title": "Parul Gautam on X: \"AI-generated presentations are getting ...",
+            "search_snippet": "AI-generated presentations are getting seriously impressive. Manus 2.0 just secured the #1 spot on Intelligence.ai 's Slides leaderboard, outperforming tools like Claude Code and Gamma 5."
+          },
+          {
+            "url": "https://x.com/Damn_coder/status/2130174500826399217",
+            "search_title": "D-Coder on X: \"AI presentation tools have been getting better ...",
+            "search_snippet": "AI presentation tools have been getting better at making slides. Manus 2.0 Slides just proved it can make slides people actually prefer. #1 on DesignArena’s Proprietary Harness Slides leaderboard with 1319 Elo, beating standalone presentation tools in blind human votes."
+          }
+        ],
         "Lovable AI": [],
-        "Bolt AI": [],
-        "Windsurf AI": [],
-        "Devin AI": [],
+        "Bolt AI": [
+          {
+            "url": "https://x.com/Bolt_NotReal/status/2130361438036230583",
+            "search_title": "Bolt on X: \"what if we started moderating slop thats 100% ...",
+            "search_snippet": "4 days ago · what if we started moderating slop thats 100% created by claude and everyone who uses ai thumbnails and icons in their games so my recommended actually has human made playable slop insteaf of unplayable ai slop"
+          },
+          {
+            "url": "https://x.com/TheodoreGrek/status/2130054292123930897",
+            "search_title": "Doc Bolt on X: \"THE INTERVIEW QUESTIONS COMPANIES DON'T WANT ...",
+            "search_snippet": "5 days ago · THE INTERVIEW QUESTIONS COMPANIES DON'T WANT YOU TO SEE BEFOREHAND 👀 Someone just put 886 real tasks from 117 tech companies into one GitHub repo. Some of them are from November 2026. What you'll find: → Algorithms and SQL → System design → AI coding tasks → Sorted by company, difficulty, role,…"
+          },
+          {
+            "url": "https://x.com/kenonews/status/2129730122102059090",
+            "search_title": "keno on X: \"Press F for opening Blender just to model a bolt ...",
+            "search_snippet": "5 days ago · Press F for opening Blender just to model a bolt. Someone just rewrote the headless side of it in Rust, built for AI agents, in a few megabytes. 11,000+ stars in 4 days."
+          },
+          {
+            "url": "https://x.com/Gilbeezyskit93/status/2131144129522606186",
+            "search_title": "Gilbeezyskit ️ on X: \"@mightydudbolt I honestly wonder all ...",
+            "search_snippet": "2 days ago · @mightydudbolt I honestly wonder all the time what 1974 George Lucas would have done with AI, since it would have let him skip the studio system altogether (at least when it came to making the film)."
+          },
+          {
+            "url": "https://x.com/TheodoreGrek/status/2130286712022565352",
+            "search_title": "Doc Bolt on X: \"STOP PAYING UP TO $200/MONTH FOR AN AI CODING ...",
+            "search_snippet": "4 days ago · STOP PAYING UP TO $200/MONTH FOR AN AI CODING AGENT! 🔥 Meet Goose: a free, open-source AI agent that runs on YOUR machine. Built by Block, now under the Linux Foundation. Desktop app + CLI (Windows, macOS, Linux) 70+ extensions via MCP Cloud providers or local models via Ollama Apache-…"
+          },
+          {
+            "url": "https://x.com/TTrimoreau/status/2131423765347082544",
+            "search_title": "Thomas Trimoreau on X: \"every ai tool solo founders actually ...",
+            "search_snippet": "1 day ago · every ai tool solo founders actually pay for in 2026, ranked. S: claude pro, chatgpt plus, cursor + grok A: perplexity, midjourney, elevenlabs B: lovable, bolt, v0 real prices, my tiers. which ai subscription would you never cancel? which one did you drop after 30 days?"
+          },
+          {
+            "url": "https://x.com/robj3d3/status/2130749555717394648",
+            "search_title": "Rob Hallam on X: \"Anthropic just killed: > Canva > Gumroad...",
+            "search_snippet": "3 days ago · Anthropic just killed: > Canva > Gumroad > Lovable > Replit > Bolt > v0 > Gamma > Typeform > CodePen > ThemeForest > Envato > Etsy printables > Notion templates > Figma Community > Framer Marketplace > Webflow Templates > Creative Market > Product Hunt > Slidesgo > SlidesCarnival > Beautifulai > P…"
+          }
+        ],
+        "Windsurf AI": [
+          {
+            "url": "https://x.com/PeterTao12/status/2131400479783723095",
+            "search_title": "智富Lab on X: \"Cursor、Windsurf这些AI编程工具，将来搞不好还能向大...",
+            "search_snippet": "1 day ago · Cursor、Windsurf这些AI编程工具，将来搞不好还能向大模型公司收广告费。 🇯🇵 日本一位开发者做了125次测试，让AI自主选择开发项目使用的API。 其中20次大模型相关任务： ️ Codex：20次选OpenAI。 ️ Gemini CLI：13次选OpenAI（含Azure），5次选谷歌。 2022年，谷歌为了成为Safari的默认搜索引擎，向苹果支付 ..."
+          },
+          {
+            "url": "https://x.com/Mmilk100/status/2129820100987650102",
+            "search_title": "milk on X: \"@peter_01__ @laogui 脱离时代背景了，windsurf 当年是仅...",
+            "search_snippet": "5 days ago · 结果被Windsurf的抢功，最后被Agy CLI彻底收编了。 谷歌本来有自己的团队，没必要收购Windsurf的，浪费钱和资源，结果还做得这么差。 1 17 1.5K milk @Mmilk100 Show translation 脱离时代背景了，windsurf 当年是仅次于 cursor 最热门的 ai 编辑器 6:07 AM · Dec 7, 2026 · 8 Views"
+          },
+          {
+            "url": "https://x.com/XRPinKE/status/2130577523029201201",
+            "search_title": "Windsurf.KE ☀️ on X: \"@moneyacademyKE @SamNato Let’s be clear ...",
+            "search_snippet": "3 days ago · @moneyacademyKE @SamNato Let’s be clear. This conference is about the Globalists desire to have total control over the Internet and AI. It’s about their safety not ours. #DefundTheUN"
+          },
+          {
+            "url": "https://x.com/SidharthVijay_/status/2131499262768812250",
+            "search_title": "SidharthVijay on X: \"Be honest devs, which AI editor are you ...",
+            "search_snippet": "1 day ago · Be honest devs, which AI editor are you actually shipping faster with right now? → Cursor → Windsurf → Claude Code → Antigravity"
+          },
+          {
+            "url": "https://x.com/peter_01__/status/2129808193002037618",
+            "search_title": "Peter on X: \"@laogui 是的。本来谷歌内部已经有Gemini CLI了，按照原...",
+            "search_snippet": "5 days ago · @laogui 是的。本来谷歌内部已经有Gemini CLI了，按照原来的发展路线估计也会出GUI版本的。结果被Windsurf的抢功，最后被Agy CLI彻底收编了。谷歌本来有自己的团队，没必要收购Windsurf的，浪费钱和资源，结果还做得这么差。"
+          },
+          {
+            "url": "https://x.com/Hu14951738/status/2130573167651369166",
+            "search_title": "Tuong on X: \"LAST HOURS: FREE CODING AGENT https://t.co ...",
+            "search_snippet": "3 days ago · LAST HOURS: FREE CODING AGENT 😭 docs.devin.ai/windsurf/plugi… Save this ASAP > Devin SWE-2.1 free ends ~15:00 VN today. Desktop + CLI only, no card, not on Cloud ..."
+          },
+          {
+            "url": "https://x.com/DLDX028/status/2130125167573758269",
+            "search_title": "断了的弦 on X: \"卧槽，一个单文件工具就能让 AI Agent 最高执行提速 ...",
+            "search_snippet": "4 days ago · 卧槽，一个单文件工具就能让 AI Agent 最高执行提速 38 倍、省下 48% 额度消耗 🤯 昨晚在日文圈一夜爆了 8.9 万浏览、2,300 书签的免费 Rust 神器「fastsh」，用单个 .exe 替掉 Windows 龟速 PowerShell，专治反重力、Claude Code、Codex 卡顿 连日本博主实测也跑出 34 倍提速，核心狠在这 3 点： • 告别反复启动和 ..."
+          }
+        ],
+        "Devin AI": [
+          {
+            "url": "https://x.com/cognition/status/2129981625538576856",
+            "search_title": "Cognition on X: \"Introducing Devin Red Teaming: an agent ...",
+            "search_snippet": "Introducing Devin Red Teaming: an agent swarm that simulates attacks on your running apps, proves every vulnerability, and opens PRs to fix them. Available today in Devin Security – with $100M+ in free scans for defenders. So you can only be in the news when you want to be."
+          },
+          {
+            "url": "https://x.com/cognition/status/2131434978521055640",
+            "search_title": "Cognition on X: \"Devin Bots live in the cloud. Now, they can ...",
+            "search_snippet": "Devin Bots live in the cloud. Now, they can control any machine you own. Your laptop, a GPU, a Modal container, or even your Roomba. (Yes, really!) Just ask your Devin Bot to set up an outpost."
+          },
+          {
+            "url": "https://x.com/devindevelopers/status/2130804711532142966",
+            "search_title": "Devin Developers on X: \"For everything, see our changelog ...",
+            "search_snippet": "What's new in Devin 🧵 1. Auto-remediation for threat scans Threat scans in Devin Security Swarm now fix what they find automatically. Turn on an auto-remediation rule, and every Critical or High finding gets a fix session and a PR, with no one starting it by hand. 3. Devin Automations now ship ..."
+          },
+          {
+            "url": "https://x.com/devindevelopers/status/2130804334669746324",
+            "search_title": "Devin Developers on X: \"8. Devin Red Teaming: an agent swarm ...",
+            "search_snippet": "What's new in Devin 🧵 1. Auto-remediation for threat scans Threat scans in Devin Security Swarm now fix what they find automatically. Turn on an auto-remediation rule, and every Critical or High finding gets a fix session and a PR, with no one starting it by hand. View media 00:00 5 replies, 16 reposts, 51 likes, 3932 views Devin Developers @devindevelopers 1h"
+          },
+          {
+            "url": "https://x.com/DevinSanLuis/status/2130401266526306575",
+            "search_title": "Devin Woodall on X: \"I recently worked with this type of ...",
+            "search_snippet": "Devin Woodall 🇺🇦 on X: \"I recently worked with this type of drone interceptor on the Kharkiv region frontline. It is a deeply complex system using a fast amount of AI tools to lock on and engage the target."
+          },
+          {
+            "url": "https://x.com/Devinyy8848/status/2131584011743207679",
+            "search_title": "Devin on X: \"@gaojingyu 名字里带ai的果然符合我对这类人的定义 你真...",
+            "search_snippet": "你放一万个心吧，llm模型代替视频模型迟早的事，一遍天天把sd挂嘴边的就两种人 1:背上巨额视频额度贷的 2:没用过，连基本工作流都没有的 2 replies, 2 likes, 49 views 高静宇 | AI 落地 @gaojingyu 5h"
+          },
+          {
+            "url": "https://x.com/LumiiDevin/status/2130311142694121819",
+            "search_title": "Devin on X: \"Ora: From Language Intelligence to ...",
+            "search_snippet": "02 / From Generative Models to Decision Models Over the past decade, the Transformer architecture and self-attention laid the foundation of modern AI. On top of them, diffusion models and autoregressive models became the two pillars of generative AI. Both share one underlying logic: generation is sampling from a data distribution."
+          }
+        ],
         "Replit Agent": [],
-        "Hermes Agent": [],
-        "OpenClaw": []
+        "Hermes Agent": [
+          {
+            "url": "https://x.com/NousResearch/status/2130453047289487732",
+            "search_title": "Nous Research on X: \"Hermes Agent started in the terminal ...",
+            "search_snippet": "Hermes Agent started in the terminal, then moved into the desktop, and now the UI has been beautifully redesigned from the ground up in v1.0.0 along with a matching web interface you can use from anywhere Get started with Hermes Desktop or the Webapp at hermesagent.com"
+          },
+          {
+            "url": "https://x.com/NousResearch/status/2130395444509323555",
+            "search_title": "Nous Research on X: \"We're officially out of beta: Hermes ...",
+            "search_snippet": "We're officially out of beta: Hermes Agent 1.0.0 is here! This is our biggest usability overhaul ever. The redesigned Hermes Desktop and Webapp now work seamlessly across your local machine, remote servers, and Hermes Cloud as one cohesive ecosystem. We packed v1 with major upgrades: - Multi-mac…"
+          },
+          {
+            "url": "https://x.com/HermesAgentTips/status/2130396314135650570",
+            "search_title": "Hermes Agent Tips on X: \"Hermes Agent The Olympus Release ...",
+            "search_snippet": "Hermes Agent The Olympus Release Update 1.0 is out, and it's built to be one of the most powerful updates out yet. An agent you can't leave running isn't much of an agent. Updates now wait for your work, the prompt cache looks after itself, and a remote agent can work on your laptop when you allo…"
+          },
+          {
+            "url": "https://x.com/iamlukethedev/status/2130405940398866513",
+            "search_title": "Luke The Dev on X: \"Hermes Agent is out of beta. 1.0 is here ...",
+            "search_snippet": "Hermes Agent is out of beta. 1.0 is here What actually changes in your day: Desktop and the Webapp got fully redesigned. One rail for Chats, Agents, Connections, Capabilities, Library, Routines and Settings, a sidebar grouped by machine and project, and split view on any page. Your Hermes Cloud…"
+          },
+          {
+            "url": "https://x.com/HermesAgentTips/status/2130079933791862952",
+            "search_title": "Hermes Agent Tips on X: \"YOUR HERMES AGENT CAN NOW RUN A ...",
+            "search_snippet": "YOUR HERMES AGENT CAN NOW RUN A SOFTWARE FACTORY. Ask for a feature on your GitHub repo. Hermes writes the spec, splits the work, builds the parts in parallel and checks the result. The clever part is the checking."
+          },
+          {
+            "url": "https://x.com/NousResearch/status/2131143940719903039",
+            "search_title": "Nous Research on X: \"Science and math are opening up to ...",
+            "search_snippet": "Science and math are opening up to anyone with a laptop and an agent. We believe this will have an immensely positive impact on human flourishing, and that access to the necessary tools must be open to all. Today we're releasing Proof Finder, a new Hermes plugin for autonomous Lean 4 theorem provi…"
+          },
+          {
+            "url": "https://x.com/nousresearch/status/2130794072285553120",
+            "search_title": "Nous Research on X: \"You can now use Gemini 4 models in ...",
+            "search_snippet": "You can now use Gemini 4 models in Hermes directly from your Google AI Ultra plan, in partnership with @Google! For the first 30 days you'll receive bonus usage separate from existing limits With our new Gmail connector, Hermes can also read, search, draft, and send emails"
+          }
+        ],
+        "OpenClaw": [
+          {
+            "url": "https://x.com/openclaw/status/2130793311766233305",
+            "search_title": "OpenClaw on X: \"IT’S FINALLY HERE! You can NOW use your ...",
+            "search_snippet": "IT’S FINALLY HERE! 🦞 You can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind!"
+          },
+          {
+            "url": "https://x.com/openclaw/status/2131479848019530056",
+            "search_title": "OpenClaw on X: \"It's so good, even @theo likes it! Try GPT ...",
+            "search_snippet": "Post OpenClaw🦞 @openclaw It's so good, even @theo likes it! 😂 Try GPT-6.3 Astra now in OpenClaw. 🦞 OpenAI @OpenAI 1h"
+          },
+          {
+            "url": "https://x.com/openclaw/status/2130753660200325564",
+            "search_title": "OpenClaw on X: \"@fuolpit We hear you and are focusing ...",
+            "search_snippet": "OpenClaw🦞 on X: \"@fuolpit We hear you and are focusing aggressively on changing this as we speak! Our last full release roughly 16 hours ago was purely Improvements focused on stability, efficiency and a smoother everyday experience."
+          },
+          {
+            "url": "https://x.com/openclaw/status/2131638437518467545",
+            "search_title": "OpenClaw on X: \"We just shipped OpenClaw 2026.12.10, a small ...",
+            "search_snippet": "We just shipped OpenClaw 2026.12.10, a small patch to get GPT-6.3 Astra working properly with your ChatGPT subscription. Thanks for your patience! 🦞 v2026.12.10 · OpenClaw From docs.openclaw.ai 6:33 AM · Dec 12, 2026 · 8,510 Views 12 replies, 12 reposts, 74 likes, 8 bookmarks Jacob Burton @chefjacob 52m"
+          },
+          {
+            "url": "https://x.com/openclaw/status/2130793314727399711",
+            "search_title": "OpenClaw on X: \"This initial 30-day pilot unlocks Gemini 4 ...",
+            "search_snippet": "This initial 30-day pilot unlocks Gemini 4 Neon (and more) on a separate pooled monthly allowance that won’t touch your Gemini app, AI Studio, or Antigravity limits. learn more about this pilot"
+          },
+          {
+            "url": "https://x.com/openclaw/status/2131211574983397605",
+            "search_title": "OpenClaw on X: \"@jhonspacejhon Much more customizable and ...",
+            "search_snippet": "@jhonspacejhon Much more customizable and many more features. Also we don’t sell you anything."
+          },
+          {
+            "url": "https://x.com/openclaw/status/2130146019665178834",
+            "search_title": "OpenClaw on X: \"And we’re just getting started \" / X",
+            "search_snippet": "Your personal AI Assistant that actually gets things done. We’re a 501(c)(3) nonprofit foundation, open and independent ..."
+          }
+        ]
       }
     },
     "tier5_discovery": {
       "label": "🔭 新产品发现层（赛道通用词，捕捉未知新产品）",
       "keywords": {
-        "new AI agent launch": [],
-        "open source AI agent": [],
+        "new AI agent launch": [
+          {
+            "url": "https://x.com/googlecloud/status/2130672630500090346",
+            "search_title": "Google Cloud on X: \"Scaling the Gemini agent for every ...",
+            "search_snippet": "Collaborate with mini agents in Google Chat and Google Docs: Seeing teammates' cursors, comments, and edits happen live has always defined Google Workspace. The Gemini agent brings AI onto that same canvas. In a Google Chat space, @mention a team mini agent to draft checklists, triage issues, answer questions, and post finished files in-thread. In Google Docs, highlight text and @mention a ..."
+          },
+          {
+            "url": "https://x.com/NewsFromGoogle/status/2130827088655532451",
+            "search_title": "News from Google on X: \"We're launching a new pilot that lets ...",
+            "search_snippet": "We're launching a new pilot that lets personal Google AI Ultra subscribers use their plan inside seven eligible coding agents: @AmpCode, fx by @Vercel, Hermes Agent by @NousResearch, omp by @stencil_labs, @OpenClaw, @OpenCode, and @pidotdev. Separate monthly allowance: This pilot adds a separate m…"
+          },
+          {
+            "url": "https://x.com/AndrewYNg/status/2130005290460541181",
+            "search_title": "Andrew Ng on X: \"We just launched “Agent Harness Engineering ...",
+            "search_snippet": "We just launched “Agent Harness Engineering”, a short course on the basics of building an agent harness. New: This comes with a Practice Build environment (shown in the image) in which you can prompt a coding agent to build a harness; and as you build, a separate AI guide the green area) watches ov…"
+          },
+          {
+            "url": "https://x.com/voiceflow/status/2131436320954216620",
+            "search_title": "Voiceflow on X: \"Announcing Voiceflow Agent Tests & Simulated ...",
+            "search_snippet": "Now, you can deploy new AI Agent versions, and Agents, with confidence as Voiceflow allows for running of thousands of simulated customer conversations. This allows you to catch unexpected responses or behavior, before launch - ensuring every customer on launch day has a battle-tested, great experience."
+          },
+          {
+            "url": "https://x.com/koltregaskes/status/2130829601442312375",
+            "search_title": "Kol Tregaskes on X: \"Big upgrade coming from OpenAI very soon ...",
+            "search_snippet": "Big upgrade coming from OpenAI very soon. They are preparing a new kind of AI assistant: a persistent agent that understands your digital life across devices. An agent that runs on web, desktop, and mobile, controls apps, takes screenshots, and works even when the computer is locked. It keeps goin…"
+          },
+          {
+            "url": "https://x.com/benhylak/status/2131097929310171316",
+            "search_title": "ben hylak on X: \"agent issues are getting a lot harder to ...",
+            "search_snippet": "agent issues are getting a lot harder to detect. and scarier too! today we’re announcing the first real-time, unsupervised issue detection system. @raindrop_ai detects most issues within 15 minutes. we hand-painted a launch video, narrated by yours truly, to explain"
+          },
+          {
+            "url": "https://x.com/AIatMeta/status/2130332900449001661",
+            "search_title": "AI at Meta on X: \"Today we're releasing Muse Ember 1.1, an ...",
+            "search_snippet": "Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model. Muse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task compared to Muse Ember…"
+          }
+        ],
+        "open source AI agent": [
+          {
+            "url": "https://x.com/AndrewYNg/status/2130005290460541181",
+            "search_title": "Andrew Ng on X: \"We just launched “Agent Harness Engineering ...",
+            "search_snippet": "5 days ago · We just launched “Agent Harness Engineering”, a short course on the basics of building an agent harness. New: This comes with a Practice Build environment (shown in the image) in which you can prompt a coding agent to build a harness; and as you build, a separate AI guide the green area) watches over your shoulder, gives suggestions, and ..."
+          },
+          {
+            "url": "https://x.com/mustafasuleyman/status/2130418019352392024",
+            "search_title": "Mustafa Suleyman on X: \"Agent generated tokens 10x greater ...",
+            "search_snippet": "4 days ago · Agent generated tokens 10x greater than human generated on Open Router. 2027 will probably be a further 100x on top."
+          },
+          {
+            "url": "https://x.com/oliviscusAI/status/2130233957820096689",
+            "search_title": "Oliver on X: \"CAD is officially F*CKED Here are 9 GitHub ...",
+            "search_snippet": "4 days ago · We make open-source Rust tools for gamedev and AI agents: Forma, Hullyeah, BoneDry, Jolteon, and Rootcause."
+          },
+          {
+            "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+            "search_title": "MiniMax (official) on X: \"Independent innovation does not ...",
+            "search_snippet": "5 days ago · Great write-up, @RyanLeeMiniMax. Glad to see the @MiniMax_AI team open-source MFlashKV. M4 selects the KV blocks each attention layer needs two layers in advance. That gives the GPU time to fetch them from SSD while it keeps computing. At 1,152 concurrent agent sessions, M4"
+          },
+          {
+            "url": "https://x.com/HowToPrompt__/status/2129838615664705902",
+            "search_title": "How To Prompt on X: \"Microsoft just killed the entire AI ...",
+            "search_snippet": "5 days ago · Microsoft just killed the entire AI agent framework industry. They proved that agent harnesses behind Codex, Claude Code, and Gemini CLI are actively making frontier models dumber, slower, and twice as expensive. Right now, the entire industry is obsessed with building massive agent harnesses. T…"
+          },
+          {
+            "url": "https://x.com/MiniMax_AI/status/2130561610251149464",
+            "search_title": "MiniMax (official) on X: \"Efficiency Is All You Need. MiniMax ...",
+            "search_snippet": "3 days ago · Efficiency Is All You Need. MiniMax Code uses 57% fewer raw tokens than Claude Code, within 0.6 benchmark points. Our research explores three dimensions of agent efficiency: token consumption, human attention and workflow reuse. A breakdown below. ↓"
+          },
+          {
+            "url": "https://x.com/_avichawla/status/2131299997039882668",
+            "search_title": "Avi Chawla on X: \"Build your own software factory: Coding ...",
+            "search_snippet": "1 day ago · Build your own software factory: Coding agents work in separate terminal sessions, so engineers have to pass the team's decisions and each agent's findings between them manually. Devs just released an open-source workspace for building a team-wide software factory with coding agents. GitHub repo…"
+          }
+        ],
         "personal AI agent": [],
-        "AI coding agent": [],
-        "AI agent framework": [],
+        "AI coding agent": [
+          {
+            "url": "https://x.com/GoogleAIStudio/status/2130800978324578457",
+            "search_title": "Try your Google AI Ultra plan in eligible coding agents",
+            "search_snippet": "3 days ago · Connect your Google AI Ultra plan Inside an eligible coding agent's model provider settings, select Google AI Ultra plan. This opens your system browser, where you can choose the personal Google Account linked to your Google AI Ultra plan and select Connect. Once you return to the app, pick a Gemini 4 model."
+          },
+          {
+            "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+            "search_title": "Microsoft AI on X: \"MAI Code 2.1 hits AA Coding Index at 6th ...",
+            "search_snippet": "2 days ago · MAI Code 2.1 hits AA Coding Index at 6th position. On par with GPT 6.2 Astra at 1/10th the cost per task. Another fantastic example of the MAI hill-climbing machine on the price-performance frontier. We’re bringing it to developers through GitHub Copilot and Microsoft Foundry very soon."
+          },
+          {
+            "url": "https://x.com/googledevs/status/2130793179704434937",
+            "search_title": "Google for Developers on X: \"In a new 30-day pilot, you can ...",
+            "search_snippet": "3 days ago · In a new 30-day pilot, you can use your personal Google AI Ultra plan to run Gemini 4 models directly inside @OpenCode, @OpenClaw, Hermes Agent by @NousResearch, @AmpCode, fx by @Vercel, @pidotdev, and omp by @stencil_labs. Connect your AI Ultra plan to build with Gemini 4 models inside these coding tools and agents with net-new limits."
+          },
+          {
+            "url": "https://x.com/AIatMeta/status/2130332900449001661",
+            "search_title": "AI at Meta on X: \"Today we're releasing Muse Ember 1.1, an ...",
+            "search_snippet": "4 days ago · Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model. Muse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task compared to Muse Ember…"
+          },
+          {
+            "url": "https://x.com/NewsFromGoogle/status/2130827088655532451",
+            "search_title": "News from Google on X: \"We're launching a new pilot that lets ...",
+            "search_snippet": "2 days ago · We're launching a new pilot that lets personal Google AI Ultra subscribers use their plan inside seven eligible coding agents: @AmpCode, fx by @Vercel, Hermes Agent by @NousResearch, omp by @stencil_labs, @OpenClaw, @OpenCode, and @pidotdev. Separate monthly allowance: This pilot adds a separate m…"
+          },
+          {
+            "url": "https://x.com/Google/status/2130825738446078054",
+            "search_title": "Google on X: \"You asked to use Gemini models in third-party ...",
+            "search_snippet": "2 days ago · You asked to use Gemini models in third-party coding agents. Now you can. In a new pilot, Google AI Ultra subscribers get a separate monthly allowance in @OpenCode, @OpenClaw, Hermes Agent by @NousResearch, @AmpCode, fx by @Vercel, @pidotdev, and omp by @stencil_labs."
+          }
+        ],
+        "AI agent framework": [
+          {
+            "url": "https://x.com/goyalshaliniuk/status/2131033699831382048",
+            "search_title": "Shalini Goyal on X: \"Which AI Agent Framework Should You ...",
+            "search_snippet": "2 days ago · Which AI Agent Framework Should You Choose? With so many AI agent frameworks available today, the right choice depends on your goals, technical skills, and use case."
+          },
+          {
+            "url": "https://x.com/EthanLinAI/status/2130144791937921421",
+            "search_title": "Ethan Lin on X: \" What if one AI agent could delegate tasks ...",
+            "search_snippet": "4 days ago · 🤖 What if one AI agent could delegate tasks to another automatically? Meet OpenAI Swarm — a lightweight experimental framework designed to make multi-agent collaboration easy to understand and build."
+          },
+          {
+            "url": "https://x.com/r3nzsec/status/2130301812766810417",
+            "search_title": "Renzon on X: \"I'm releasing 400+ GB of post-compromise data ...",
+            "search_snippet": "4 days ago · I'm releasing 400+ GB of post-compromise data from ARTEX, an agentic offensive framework, breaking into a realistic enterprise: Azure and ELK logs, triage collections, disk images, memory dumps and packet captures. AI agents can now run a full intrusion from one prompt, but there is very little public telemetry of what that looks like."
+          },
+          {
+            "url": "https://x.com/HowToPrompt__/status/2129838615664705902",
+            "search_title": "How To Prompt on X: \"Microsoft just killed the entire AI ...",
+            "search_snippet": "5 days ago · Microsoft just killed the entire AI agent framework industry. They proved that agent harnesses behind Codex, Claude Code, and Gemini CLI are actively making frontier models dumber, slower, and twice as expensive."
+          },
+          {
+            "url": "https://x.com/AKhomssi/status/2131523150995395053",
+            "search_title": "EL KHOMSSI ABDERRAHIM⏳ on X: \" 6 GitHub projects to build ...",
+            "search_snippet": "1 day ago · One important update: Microsoft has moved beyond AutoGen and recommends its Microsoft Agent Framework for new projects. Don’t build a 20-tool stack just because you can. Pick one agent framework, connect the tools you need, then measure the results. #AIAgents #OpenSource #GitHub #AIイラスト"
+          },
+          {
+            "url": "https://x.com/rohanpaul_ai/status/2131608611097117069",
+            "search_title": "Rohan Paul on X: \"New NVIDIA paper shows that 1 engineer ...",
+            "search_snippet": "12 hours ago · New NVIDIA paper shows that 1 engineer directing coding agents, with no line-by-line human review, built an inference framework that beats vLLM and SGLang. Serving frameworks like vLLM and SGLang are built by large teams, with a human reviewing every change. Agent-built engines so far target 1 mod…"
+          },
+          {
+            "url": "https://x.com/DarkWebInformer/status/2131065451065045412",
+            "search_title": "Dark Web Informer on X: \" HYDRAX, a heavily modified ...",
+            "search_snippet": "2 days ago · 👀🚨 HYDRAX, a heavily modified version of the AI-powered hacking framework ARTEX, is being advertised on a cybercrime forum following more than two months of claimed development. The actor, known as \"fooble,\" claims to have consumed over 10 billion AI tokens while reworking the framework, expandi…"
+          }
+        ],
         "just launched AI": [],
-        "AI product hunt": []
+        "AI product hunt": [
+          {
+            "url": "https://x.com/genmagic_co/status/2130582603644211560",
+            "search_title": "GenMagic on X: \"GenMagic is live on Product Hunt: 461 AI ...",
+            "search_snippet": "3 days ago · GenMagic: One API key for 90+ AI image, video and voice models | Product Hunt From producthunt.com 8:37 AM · Dec 9, 2026 · 3"
+          },
+          {
+            "url": "https://x.com/kinvid_app/status/2131662932421353831",
+            "search_title": "KinVid App on X: \"Kinvid is live on Product Hunt today! AI ...",
+            "search_snippet": "12 hours ago · Kinvid is live on Product Hunt today! 🚀 AI video, images and audio in one place, with the exact price shown before every job. We have an official ChatGPT plugin, and the same MCP connector works in Claude and Cursor."
+          },
+          {
+            "url": "https://x.com/HaileyAILabs/status/2130113536663974116",
+            "search_title": "Hailey on X: \"恭喜 Mira 拿下 Product Hunt 第一！ 最近两周高强度用...",
+            "search_snippet": "4 days ago · 恭喜 Mira 拿下 Product Hunt 第一！ 🏆 最近两周高强度用 AI 开发 3D 游戏，感触还挺深的。 每天同时跑好几个 Agent，在不同工具之间来回切换，光是管理这些 AI 工具就花了不少精力。"
+          },
+          {
+            "url": "https://x.com/LenardReads/status/2131521912648212912",
+            "search_title": "莱纳德 on X: \"【Product Hunt 今日新品 · 12月11日】 ① Lumo Code 为...",
+            "search_snippet": "1 day ago · 【Product Hunt 今日新品 · 12月11日】 ① Lumo Code 为终端提供私密的 AI 编程助手 终端编程怕泄露代码？ 它本地运行AI，隐私有保障 ② Pane 把你的数据变成抽象艺术：Mac 上的动态壁纸 数据可视化太枯燥？"
+          },
+          {
+            "url": "https://x.com/bearlyai/status/2130308938503451119",
+            "search_title": "Bearly AI on X: \"Twelve AI subscriptions: $332.97 a month ...",
+            "search_snippet": "4 days ago · Twelve AI subscriptions: $332.97 a month. Bearly Pro: $20. Claude, GPT, Gemini, Grok, plus meetings, transcripts, images, video, voice, PDFs and cited answers. One app, with end-to-end encryption for your chats. We relaunched on Product Hunt today. Try Bearly free: bearly.ai/?utm_source=x&… View media 2:30 PM · Dec 8, 2026 · 3,892 Views 2 replies, 1 repost, 4 likes, 7 bookmarks Bearly AI ..."
+          },
+          {
+            "url": "https://x.com/robj3d3/status/2130749555717394648",
+            "search_title": "Rob Hallam on X: \"Anthropic just killed: > Canva > Gumroad...",
+            "search_snippet": "3 days ago · Anthropic just killed: > Canva > Gumroad > Lovable > Replit > Bolt > v0 > Gamma > Typeform > CodePen > ThemeForest > Envato > Etsy printables > Notion templates > Figma Community > Framer Marketplace > Webflow Templates > Creative Market > Product Hunt > Slidesgo > SlidesCarnival > Beautifulai > P…"
+          },
+          {
+            "url": "https://x.com/leincentees/status/2130629950562845084",
+            "search_title": "Niel Vincent Cano on X: \" FIND: jobs pulled from every major ...",
+            "search_snippet": "3 days ago · 🔍 FIND: jobs pulled from every major board + company career pages + startup hiring signals. No more refreshing 10 sites."
+          }
+        ]
       }
     }
   },
-  "totalResults": 6,
-  "failedKeywords": 51,
+  "totalResults": 274,
+  "failedKeywords": 9,
   "failedKeywordsList": [
-    "Kimi K2.5",
-    "Kimi AI",
-    "Kimi Claw",
-    "Moonshot AI",
-    "月之暗面",
     "Claude",
-    "Claude Code",
     "Anthropic",
-    "Cursor",
-    "Michael Truell",
-    "OpenAI",
-    "ChatGPT",
-    "Sam Altman",
     "Gemini",
-    "Sundar Pichai",
-    "DeepSeek",
-    "DeepSeek-V4",
-    "DeepSeek V4",
     "DS-V4",
-    "梁文锋",
-    "Grok",
-    "Elon Musk xAI",
-    "Copilot",
-    "Satya Nadella",
-    "Meta AI",
-    "Mark Zuckerberg Llama",
-    "vibe coding",
-    "AI replace jobs",
-    "Chinese AI Silicon Valley",
-    "open source AI",
-    "AI bubble",
-    "AI agent",
     "AI ARR revenue",
-    "AI startup funding",
-    "AI pricing",
-    "AI valuation",
-    "Manus AI",
     "Lovable AI",
-    "Bolt AI",
-    "Windsurf AI",
-    "Devin AI",
     "Replit Agent",
-    "Hermes Agent",
-    "OpenClaw",
-    "new AI agent launch",
-    "open source AI agent",
     "personal AI agent",
-    "AI coding agent",
-    "AI agent framework",
-    "just launched AI",
-    "AI product hunt"
+    "just launched AI"
   ]
 }
